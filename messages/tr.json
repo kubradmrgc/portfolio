@@ -108,6 +108,34 @@
   "cv": {
     "download": "CV İndir"
   },
+  "statusBar": {
+    "label": "Canlı durum",
+    "time": "Saat",
+    "city": "Elazığ",
+    "projects": "Proje",
+    "inProgress": "{count} tanesi sürüyor",
+    "scroll": "Kaydırma",
+    "mode": "Mod",
+    "modes": {
+      "morning": "Sabah kahvesi + kod",
+      "focus": "Odak modu",
+      "evening": "Fikir saati",
+      "night": "Gece kuşu",
+      "sleep": "Muhtemelen uykuda"
+    },
+    "idea": "Sıradaki fikir",
+    "ideas": [
+      "Mevzuat asistanına sesli soru",
+      "QubIT'e arkadaşla düello modu",
+      "Taksimetre'ye trafik tahmini",
+      "CVE panosuna haftalık e-posta özeti",
+      "FUBiltag'e 3B tümör görselleştirme",
+      "ByteHane'ye haftalık quiz ligi",
+      "Bu sayfaya gizli bir mini oyun"
+    ],
+    "status": "Durum",
+    "statusValue": "Staja açık"
+  },
   "footer": {
     "rights": "Tüm hakları saklıdır.",
     "madeWith": "Next.js ve biraz pastel boya ile yapıldı."

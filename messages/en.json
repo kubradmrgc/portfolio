@@ -108,6 +108,34 @@
   "cv": {
     "download": "Download CV"
   },
+  "statusBar": {
+    "label": "Live status",
+    "time": "Time",
+    "city": "Elazığ",
+    "projects": "Projects",
+    "inProgress": "{count} in progress",
+    "scroll": "Scroll",
+    "mode": "Mode",
+    "modes": {
+      "morning": "Coffee + code",
+      "focus": "Focus mode",
+      "evening": "Idea hour",
+      "night": "Night owl",
+      "sleep": "Probably asleep"
+    },
+    "idea": "Next idea",
+    "ideas": [
+      "Voice questions for the regulation assistant",
+      "Friend duel mode for QubIT",
+      "Traffic forecasts in Taksimetre",
+      "Weekly email digest for the CVE dashboard",
+      "3D tumor visualization for FUBiltag",
+      "A weekly quiz league for ByteHane",
+      "A hidden mini game on this page"
+    ],
+    "status": "Status",
+    "statusValue": "Open to internships"
+  },
   "footer": {
     "rights": "All rights reserved.",
     "madeWith": "Made with Next.js and a little pastel paint."

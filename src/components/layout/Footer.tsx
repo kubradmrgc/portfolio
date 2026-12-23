@@ -1,7 +1,8 @@
 import { getTranslations } from "next-intl/server";
-import { getSiteConfig } from "@/lib/content";
+import { getProjects, getSiteConfig } from "@/lib/content";
 import { Mail } from "lucide-react";
 import { Squiggle } from "@/components/ui/BlobDecor";
+import { LiveStatusBar } from "@/components/layout/LiveStatusBar";
 
 interface FooterProps {
   name: string;
@@ -11,6 +12,8 @@ export async function Footer({ name }: FooterProps) {
   const t = await getTranslations("footer");
   const siteConfig = getSiteConfig();
   const year = new Date().getFullYear();
+  const projects = getProjects();
+  const inProgressCount = projects.filter((project) => project.status === "in-progress").length;
 
   const links = [
     { href: siteConfig.social.github, label: "GitHub" },
@@ -19,6 +22,7 @@ export async function Footer({ name }: FooterProps) {
 
   return (
     <footer className="mt-24 border-t border-line">
+      <LiveStatusBar projectCount={projects.length} inProgressCount={inProgressCount} />
       <div className="container-page flex flex-col items-center justify-between gap-6 py-10 md:flex-row">
         <div className="flex flex-col items-center gap-2 md:items-start">
           <Squiggle tone="rose" className="h-4 w-16" />

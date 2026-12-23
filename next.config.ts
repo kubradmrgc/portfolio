@@ -17,7 +17,7 @@ const nextConfig: NextConfig = {
     ? { output: "export" as const }
     : {
         async redirects() {
-          return [{ source: "/", destination: "/tr/", permanent: false }];
+          return [{ source: "/", destination: "/en/", permanent: false }];
         },
       }),
   basePath,

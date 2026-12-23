@@ -2,12 +2,8 @@ import { routing } from "@/i18n/routing";
 import { withBasePath } from "@/lib/utils";
 
 const defaultHref = withBasePath(`/${routing.defaultLocale}/`);
-const englishHref = withBasePath("/en/");
 
-const redirectScript = `
-  var lang = (navigator.language || "").toLowerCase();
-  location.replace(lang.indexOf("tr") === 0 ? ${JSON.stringify(defaultHref)} : ${JSON.stringify(englishHref)});
-`;
+const redirectScript = `location.replace(${JSON.stringify(defaultHref)});`;
 
 export default function RootPage() {
   return (

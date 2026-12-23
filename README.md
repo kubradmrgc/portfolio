@@ -2,14 +2,14 @@
 
 Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl ile geliştirildi. Aynı kod iki yerde yayınlanır:
 
-- **Vercel:** [portfolio-three-iota-usi466y0m6.vercel.app](https://portfolio-three-iota-usi466y0m6.vercel.app/tr/)
+- **Vercel:** [portfolio-three-iota-usi466y0m6.vercel.app](https://portfolio-three-iota-usi466y0m6.vercel.app/en/)
 - **GitHub Pages:** [kubradmrgc.github.io/portfolio](https://kubradmrgc.github.io/portfolio/)
 
 ByteHane kanalları (günlük teknoloji haberleri ve quizler): [Telegram](https://t.me/ByteHaneco) · [WhatsApp](https://whatsapp.com/channel/0029Vb5bFLd4o7qGpWSBJ50Q)
 
 ## Özellikler
 
-- TR / EN çok dilli destek (`/tr`, `/en`)
+- EN / TR çok dilli destek (`/en` varsayılan, `/tr`)
 - İçerik JSON dosyalarından yönetilir; kod değiştirmeden proje, deneyim ve beceri eklenebilir
 - Her proje için statik olarak üretilen detay sayfası (`/[locale]/projects/[slug]`): ekran görüntüsü galerisi, öne çıkanlar, rol ve ekip bilgisi, önceki/sonraki proje
 - Proje sayfasında kategoriye göre filtreleme
@@ -80,8 +80,8 @@ Tarayıcı: [http://localhost:3000](http://localhost:3000)
 
 | Ortam | Çıktı | Kök adres (`/`) | Görseller |
 |-------|-------|-----------------|-----------|
-| GitHub Pages ve yerel `npm run build` | `output: "export"` ile `out/` klasörüne statik dosyalar | Tarayıcı diline göre `/tr/` veya `/en/` sayfasına yönlendiren statik sayfa | Optimize edilmeden sunulur |
-| Vercel (`VERCEL` değişkeni tanımlı) | Next.js'in Vercel çalışma zamanı | Sunucu tarafında `/tr/` yönlendirmesi | Vercel görsel optimizasyonu |
+| GitHub Pages ve yerel `npm run build` | `output: "export"` ile `out/` klasörüne statik dosyalar | `/en/` sayfasına yönlendiren statik sayfa | Optimize edilmeden sunulur |
+| Vercel (`VERCEL` değişkeni tanımlı) | Next.js'in Vercel çalışma zamanı | Sunucu tarafında `/en/` yönlendirmesi | Vercel görsel optimizasyonu |
 
 Statik export sunucu gerektiren özellikleri desteklemediği için `proxy.ts` kullanılmaz.
 
@@ -94,7 +94,7 @@ Statik export sunucu gerektiren özellikleri desteklemediği için `proxy.ts` ku
 
 ### Vercel
 
-Canlı adres: [portfolio-three-iota-usi466y0m6.vercel.app](https://portfolio-three-iota-usi466y0m6.vercel.app/tr/)
+Canlı adres: [portfolio-three-iota-usi466y0m6.vercel.app](https://portfolio-three-iota-usi466y0m6.vercel.app/en/)
 
 Repo Vercel'e bağlı; ek ayar gerekmez. Site kökte çalışır ve sitemap/Open Graph adresi `VERCEL_PROJECT_PRODUCTION_URL` üzerinden otomatik bulunur. Kendi alan adınızı bağlarsanız `NEXT_PUBLIC_SITE_URL` değişkenini Vercel'de o adresle tanımlayın.
 

@@ -8,6 +8,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { LocaleHtmlAttr } from "@/components/layout/LocaleHtmlAttr";
+import { CursorSparkles } from "@/components/layout/CursorSparkles";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -59,6 +60,7 @@ export default async function LocaleLayout({
           <Header name={siteConfig.name} />
           <main className="flex-1">{children}</main>
           <Footer name={siteConfig.name} />
+          <CursorSparkles />
         </ThemeProvider>
       </NextIntlClientProvider>
     </>

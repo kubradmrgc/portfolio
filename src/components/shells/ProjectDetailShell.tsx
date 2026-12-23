@@ -47,6 +47,7 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
         <Reveal>
           <Link
             href="/projects"
+            transitionTypes={["nav-back"]}
             className="group mb-8 inline-flex items-center gap-2 text-sm font-semibold text-ink-soft hover:text-ink"
           >
             <ArrowLeft className="h-4 w-4 transition-transform group-hover:-translate-x-1" />
@@ -229,6 +230,7 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
         {previous ? (
           <Link
             href={`/projects/${previous.slug}`}
+            transitionTypes={["nav-back"]}
             className="group rounded-3xl border border-line bg-surface p-6 shadow-soft transition-all hover:-translate-y-1"
           >
             <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-ink-soft">
@@ -245,6 +247,7 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
         {next && (
           <Link
             href={`/projects/${next.slug}`}
+            transitionTypes={["nav-forward"]}
             className="group rounded-3xl border border-line bg-surface p-6 text-right shadow-soft transition-all hover:-translate-y-1"
           >
             <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-ink-soft">

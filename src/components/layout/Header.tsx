@@ -25,6 +25,11 @@ function isActivePath(pathname: string, href: string): boolean {
   return href === "/" ? pathname === "/" : pathname.startsWith(href);
 }
 
+function transitionTypesFor(activeIndex: number, targetIndex: number): string[] | undefined {
+  if (activeIndex === -1 || activeIndex === targetIndex) return undefined;
+  return [targetIndex > activeIndex ? "nav-forward" : "nav-back"];
+}
+
 export function Header({ name }: HeaderProps) {
   const t = useTranslations("nav");
   const pathname = usePathname();
@@ -40,9 +45,11 @@ export function Header({ name }: HeaderProps) {
   }, []);
 
   const [firstName, ...rest] = name.split(" ");
+  const activeIndex = navItems.findIndex((item) => isActivePath(pathname, item.href));
 
   return (
     <header
+      style={{ viewTransitionName: "site-header" }}
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
         scrolled || mobileOpen
@@ -71,20 +78,30 @@ export function Header({ name }: HeaderProps) {
           className="hidden items-center gap-1 rounded-full border border-line bg-surface/70 p-1 shadow-soft backdrop-blur md:flex"
           aria-label="Main"
         >
-          {navItems.map((item) => (
-            <Link
-              key={item.key}
-              href={item.href}
-              className={cn(
-                "rounded-full px-4 py-2 text-sm font-semibold transition-colors",
-                isActivePath(pathname, item.href)
-                  ? "bg-lavender-soft text-ink"
-                  : "text-ink-soft hover:text-ink",
-              )}
-            >
-              {t(item.key)}
-            </Link>
-          ))}
+          {navItems.map((item, index) => {
+            const active = index === activeIndex;
+            return (
+              <Link
+                key={item.key}
+                href={item.href}
+                transitionTypes={transitionTypesFor(activeIndex, index)}
+                aria-current={active ? "page" : undefined}
+                className={cn(
+                  "relative rounded-full px-4 py-2 text-sm font-semibold transition-colors",
+                  active ? "text-ink" : "text-ink-soft hover:bg-surface-muted/70 hover:text-ink",
+                )}
+              >
+                {active && (
+                  <span
+                    aria-hidden
+                    style={{ viewTransitionName: "nav-pill" }}
+                    className="absolute inset-0 rounded-full bg-lavender-soft"
+                  />
+                )}
+                <span className="relative">{t(item.key)}</span>
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-1">
@@ -105,10 +122,11 @@ export function Header({ name }: HeaderProps) {
       {mobileOpen && (
         <nav className="container-page pb-5 md:hidden" aria-label="Mobile">
           <ul className="flex flex-col gap-1 rounded-blob border border-line bg-surface p-2 shadow-soft">
-            {navItems.map((item) => (
+            {navItems.map((item, index) => (
               <li key={item.key}>
                 <Link
                   href={item.href}
+                  transitionTypes={transitionTypesFor(activeIndex, index)}
                   onClick={() => setMobileOpen(false)}
                   className={cn(
                     "block rounded-full px-4 py-3 text-base font-semibold transition-colors",

@@ -28,6 +28,9 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
   },
+  experimental: {
+    viewTransition: true,
+  },
   turbopack: {
     root: path.dirname(fileURLToPath(import.meta.url)),
   },

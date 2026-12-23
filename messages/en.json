@@ -21,6 +21,7 @@
   },
   "home": {
     "featuredSubtitle": "The work I've poured the most into lately.",
+    "marqueeLabel": "Technologies I use",
     "skillsTitle": "What I work with",
     "skillsSubtitle": "My everyday toolbox, from backend to data, interfaces to desktop.",
     "ctaTitle": "Shall we build something together?",

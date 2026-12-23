@@ -18,6 +18,7 @@ import { Card } from "@/components/ui/Card";
 import { Reveal } from "@/components/ui/Reveal";
 import { BlobDecor, Sparkle, Squiggle } from "@/components/ui/BlobDecor";
 import { BrushUnderline } from "@/components/ui/BrushUnderline";
+import { TechMarquee } from "@/components/ui/TechMarquee";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 
 interface HomeShellProps {
@@ -41,6 +42,10 @@ export async function HomeShell({ locale }: HomeShellProps) {
   const tProject = await getTranslations("project");
   const tCategories = await getTranslations("categories");
   const tStatus = await getTranslations("status");
+
+  const marqueeItems = siteConfig.skills
+    .filter((group) => group.id !== "spoken")
+    .flatMap((group) => group.items.map((item) => localizeMaybe(item, locale)));
 
   const [firstName, ...lastNames] = siteConfig.name.split(" ");
   const initials = siteConfig.name
@@ -138,6 +143,8 @@ export async function HomeShell({ locale }: HomeShellProps) {
           </Reveal>
         </div>
       </section>
+
+      <TechMarquee items={marqueeItems} label={tHome("marqueeLabel")} />
 
       {/* Currently building */}
       {focus.length > 0 && (

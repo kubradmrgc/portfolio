@@ -111,6 +111,7 @@
   "statusBar": {
     "label": "Canlı durum",
     "time": "Saat",
+    "country": "Türkiye",
     "projects": "Proje",
     "inProgress": "{count} tanesi sürüyor",
     "scroll": "Kaydırma",

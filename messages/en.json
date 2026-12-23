@@ -111,6 +111,7 @@
   "statusBar": {
     "label": "Live status",
     "time": "Time",
+    "country": "Türkiye",
     "projects": "Projects",
     "inProgress": "{count} in progress",
     "scroll": "Scroll",

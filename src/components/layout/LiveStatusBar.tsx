@@ -66,7 +66,7 @@ export function LiveStatusBar({ projectCount, inProgressCount }: LiveStatusBarPr
   const ideaIndex = epochSecond === null ? 0 : Math.floor(epochSecond / IDEA_INTERVAL_SECONDS) % ideas.length;
 
   const items = [
-    { key: "time", label: `${t("time")} · ${t("city")}`, value: time, dot: "bg-lavender" },
+    { key: "time", label: t("time"), value: time, dot: "bg-lavender" },
     {
       key: "projects",
       label: t("projects"),

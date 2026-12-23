@@ -111,7 +111,6 @@
   "statusBar": {
     "label": "Live status",
     "time": "Time",
-    "city": "Elazığ",
     "projects": "Projects",
     "inProgress": "{count} in progress",
     "scroll": "Scroll",

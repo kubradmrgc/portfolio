@@ -5,6 +5,8 @@ Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl i
 - **Vercel:** [portfolio-three-iota-usi466y0m6.vercel.app](https://portfolio-three-iota-usi466y0m6.vercel.app/tr/)
 - **GitHub Pages:** [kubradmrgc.github.io/portfolio](https://kubradmrgc.github.io/portfolio/)
 
+ByteHane kanalları (günlük teknoloji haberleri ve quizler): [Telegram](https://t.me/ByteHaneco) · [WhatsApp](https://whatsapp.com/channel/0029Vb5bFLd4o7qGpWSBJ50Q)
+
 ## Özellikler
 
 - TR / EN çok dilli destek (`/tr`, `/en`)
@@ -14,6 +16,8 @@ Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl i
 - Pastel tonlu, yumuşak formlu tasarım; açık tema varsayılan, koyu tema isteğe bağlı
 - Ana sayfada çapraz kurdele şeklinde kayan teknoloji bandı (fareyle üzerine gelince durur)
 - Kaydırınca beliren animasyonlar; hareketi azaltma tercihinde tüm animasyonlar kapanır
+- Menüde sıraya göre yön değiştiren sayfa geçişleri ve kayan aktif sayfa göstergesi (View Transitions)
+- Footer'da canlı durum şeridi ve ByteHane Telegram / WhatsApp kanal linkleri
 - SEO: sitemap (proje sayfaları dahil), robots, Open Graph
 
 ## Projeler
@@ -28,7 +32,7 @@ Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl i
 | Sigorta Veri Ambarı | Veri & AI | Tamamlandı |
 | TerraVision | Full Stack | Tamamlandı |
 | Taksimetre | Frontend | Tamamlandı |
-| ByteHane İçerik Otomasyonu | Veri & AI | Tamamlandı |
+| ByteHane İçerik Otomasyonu ([Telegram](https://t.me/ByteHaneco) · [WhatsApp](https://whatsapp.com/channel/0029Vb5bFLd4o7qGpWSBJ50Q)) | Veri & AI | Tamamlandı |
 | YMH219 Masaüstü Uygulamaları | Masaüstü | Tamamlandı |
 
 Ekran görüntüleri projelerin kendi README'lerinden alındı; en fazla 1600 piksele küçültülüp JPEG'e çevrildi.

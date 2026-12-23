@@ -20,6 +20,12 @@ export async function Footer({ name }: FooterProps) {
     { href: siteConfig.social.linkedin, label: "LinkedIn" },
   ].filter((link): link is { href: string; label: string } => Boolean(link.href));
 
+  const community = siteConfig.community;
+  const channels = [
+    { href: community?.telegram, label: "Telegram", className: "hover:bg-lavender-soft" },
+    { href: community?.whatsapp, label: "WhatsApp", className: "hover:bg-sage-soft" },
+  ].filter((link): link is { href: string; label: string; className: string } => Boolean(link.href));
+
   return (
     <footer className="mt-24 border-t border-line">
       <LiveStatusBar projectCount={projects.length} inProgressCount={inProgressCount} />
@@ -32,7 +38,29 @@ export async function Footer({ name }: FooterProps) {
           <p className="text-xs text-ink-soft/80">{t("madeWith")}</p>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          {community && channels.length > 0 && (
+            <div
+              role="group"
+              aria-label={t("community", { name: community.name })}
+              className="flex items-center gap-1 rounded-full border border-line bg-surface/60 py-1 pl-4 pr-1"
+            >
+              <span className="mr-1 font-mono text-[11px] uppercase tracking-[0.15em] text-ink-soft">
+                {community.name}
+              </span>
+              {channels.map((channel) => (
+                <a
+                  key={channel.label}
+                  href={channel.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`rounded-full px-3 py-1.5 text-sm font-semibold text-ink-soft transition-colors hover:text-ink ${channel.className}`}
+                >
+                  {channel.label}
+                </a>
+              ))}
+            </div>
+          )}
           {links.map((link) => (
             <a
               key={link.label}

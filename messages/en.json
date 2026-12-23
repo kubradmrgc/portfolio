@@ -138,7 +138,8 @@
   },
   "footer": {
     "rights": "All rights reserved.",
-    "madeWith": "Made with Next.js and a little pastel paint."
+    "madeWith": "Made with Next.js and a little pastel paint.",
+    "community": "{name} channels"
   },
   "theme": {
     "light": "Light theme",

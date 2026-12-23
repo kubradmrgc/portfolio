@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="825" viewBox="0 0 800 550" role="img" aria-label="OMDB">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe0d4"/>
+      <stop offset="1" stop-color="#f7d8e6"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#3d2f4a" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="550" fill="url(#bg)"/>
+  <rect width="800" height="550" fill="url(#dots)"/>
+  <path d="M-40 430 C120 370 220 490 380 450 C520 415 560 510 840 470 V590 H-40 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M620 -30 C720 10 760 90 840 80 V-30 Z" fill="#ffffff" opacity="0.4"/>
+  <circle cx="170" cy="150" r="60" fill="#eea78c" opacity="0.25"/>
+  <g transform="translate(-30 10) scale(0.95)">
+    <rect x="450" y="110" width="300" height="200" rx="28" stroke="#eea78c" stroke-width="10" fill="none"/>
+    <path d="M565 170 L645 210 L565 250 Z" fill="#eea78c"/></g>
+  <text x="110" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#3d2f4a">OMDB</text>
+  <text x="112" y="436" font-family="'Courier New', monospace" font-size="17" fill="#3d2f4a" opacity="0.65">frontend · movies</text>
+</svg>

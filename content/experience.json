@@ -1,0 +1,151 @@
+{
+  "experience": [
+    {
+      "id": "intern-prodrom",
+      "type": "internship",
+      "role": {
+        "tr": "Yazılım Geliştirme Stajyeri",
+        "en": "Software Development Intern"
+      },
+      "company": {
+        "tr": "Prodrom ITC Solutions",
+        "en": "Prodrom ITC Solutions"
+      },
+      "period": {
+        "tr": "Ağustos 2026 – Eylül 2026",
+        "en": "Aug 2026 – Sep 2026"
+      },
+      "description": {
+        "tr": "Kurumsal IT çözümlerinde yazılım mimarisi ve entegrasyon süreçlerine destek verdim. NVD zafiyetlerini RAG ve LLM ile özetleyip kritik bulguları Telegram'a ileten Akıllı CVE Analizi aracını teslim ettim.",
+        "en": "Supported software architecture and integration work on enterprise IT solutions. Delivered the Smart CVE Analysis tool, which summarizes NVD vulnerabilities with RAG and an LLM and forwards critical findings to Telegram."
+      },
+      "order": 1
+    },
+    {
+      "id": "intern-komtas",
+      "type": "internship",
+      "role": {
+        "tr": "Yazılım Mühendisliği Stajyeri",
+        "en": "Software Engineering Intern"
+      },
+      "company": {
+        "tr": "Komtaş",
+        "en": "Komtaş"
+      },
+      "period": {
+        "tr": "Temmuz 2026 – Ağustos 2026",
+        "en": "Jul 2026 – Aug 2026"
+      },
+      "description": {
+        "tr": "Informatica CDI Taskflow ile sigorta OLTP verisini Staging ve DWH katmanlarına taşıdım, mapping görevlerini paralel çalışacak şekilde orkestre ettim ve analitik sorguları 10 Datamart tablosuna dönüştürerek acente, prim ve teminat raporlarını açtım.",
+        "en": "Moved insurance OLTP data into Staging and DWH layers with Informatica CDI Taskflows, orchestrated mapping tasks to run in parallel, and turned analytical queries into 10 Datamart tables for agency, premium, and coverage reporting."
+      },
+      "order": 2
+    },
+    {
+      "id": "exp-firat-kariyer",
+      "type": "work",
+      "role": {
+        "tr": "Full Stack Geliştirici",
+        "en": "Full Stack Developer"
+      },
+      "company": {
+        "tr": "Fırat Üniversitesi Kariyer Merkezi",
+        "en": "Fırat University Career Center"
+      },
+      "period": {
+        "tr": "Ağustos 2025 – Haziran 2026",
+        "en": "Aug 2025 – Jun 2026"
+      },
+      "description": {
+        "tr": "Kurumsal web platformları ve öğrenci/mezun portallarının arayüzlerini UX odaklı geliştirdim. HTML, CSS, JavaScript ile React ve Angular kullanarak dinamik ve ölçeklenebilir çözümler sundum.",
+        "en": "Developed UX-focused interfaces for institutional web platforms and student/alumni portals. Delivered dynamic, scalable solutions using HTML, CSS, JavaScript, React, and Angular."
+      },
+      "order": 3
+    },
+    {
+      "id": "exp-hsd-firat",
+      "type": "work",
+      "role": {
+        "tr": "Full Stack Geliştirici",
+        "en": "Full Stack Developer"
+      },
+      "company": {
+        "tr": "HSD Fırat University — Proje Komitesi",
+        "en": "HSD Fırat University — Project Committee"
+      },
+      "period": {
+        "tr": "Ocak 2025 – Haziran 2025",
+        "en": "Jan 2025 – Jun 2025"
+      },
+      "description": {
+        "tr": "Proje komitesi bünyesinde ekiple iş birliği içinde yazılım projelerinin uçtan uca geliştirilmesini sağladım. Web uygulamalarının frontend ve backend mimarilerini kodlayarak topluluk odaklı teknik projelerin hayata geçirilmesinde aktif rol aldım.",
+        "en": "Collaborated within the project committee to deliver end-to-end software projects. Built frontend and backend architectures for community-focused technical initiatives."
+      },
+      "order": 4
+    },
+    {
+      "id": "cert-akbank-web",
+      "type": "certificate",
+      "role": {
+        "tr": "Sertifika",
+        "en": "Certificate"
+      },
+      "company": {
+        "tr": "Akbank Gençlik Akademisi — Web Programlama",
+        "en": "Akbank Youth Academy — Web Programming"
+      },
+      "period": {
+        "tr": "2024 – 2025",
+        "en": "2024 – 2025"
+      },
+      "description": {
+        "tr": "Web programlama temelleri ve modern web geliştirme uygulamaları.",
+        "en": "Web programming fundamentals and modern web development practices."
+      },
+      "order": 4
+    },
+    {
+      "id": "cert-gelecegi-esitle",
+      "type": "certificate",
+      "role": {
+        "tr": "Sertifika",
+        "en": "Certificate"
+      },
+      "company": {
+        "tr": "Geleceği Eşitle — Web Programlama ve Geliştirme Pre-Bootcamp",
+        "en": "Equalize the Future — Web Programming & Development Pre-Bootcamp"
+      },
+      "period": {
+        "tr": "2024 – 2025",
+        "en": "2024 – 2025"
+      },
+      "description": {
+        "tr": "Web programlama ve geliştirme odaklı pre-bootcamp programı.",
+        "en": "Pre-bootcamp program focused on web programming and development."
+      },
+      "order": 5
+    },
+    {
+      "id": "cert-akbank-finans",
+      "type": "certificate",
+      "role": {
+        "tr": "Sertifika",
+        "en": "Certificate"
+      },
+      "company": {
+        "tr": "Akbank Gençlik Akademisi — Finans ve Borsa",
+        "en": "Akbank Youth Academy — Finance & Stock Market"
+      },
+      "period": {
+        "tr": "2024 – 2025",
+        "en": "2024 – 2025"
+      },
+      "description": {
+        "tr": "Finans ve borsa temelleri eğitim programı.",
+        "en": "Fundamentals of finance and stock market training program."
+      },
+      "order": 6
+    }
+  ]
+}

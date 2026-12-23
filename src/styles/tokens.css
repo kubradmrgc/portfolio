@@ -1,0 +1,81 @@
+/* Soft & personal design tokens — light is default, .dark overrides */
+
+:root {
+  --bg: #fbf7f2;
+  --surface: #ffffff;
+  --surface-muted: #f5efe8;
+  --ink: #3d2f4a;
+  --ink-soft: #6e6178;
+  --line: #ebe2d8;
+
+  --accent: #7a5fc7;
+  --lavender: #b8a6e8;
+  --lavender-soft: #eee8fb;
+  --peach: #f0a487;
+  --peach-soft: #fdeadf;
+  --sage: #86c2a2;
+  --sage-soft: #e1f1e7;
+  --rose: #e897b6;
+  --rose-soft: #fbe5ee;
+  --butter: #f2cf74;
+  --butter-soft: #fcf2d6;
+
+  --shadow-color: 61 47 74;
+  --paper-dot: rgb(61 47 74 / 0.05);
+
+  --container-max: 1200px;
+  --gutter: 1.5rem;
+}
+
+.dark {
+  --bg: #1d1724;
+  --surface: #282031;
+  --surface-muted: #31283b;
+  --ink: #f4edf6;
+  --ink-soft: #c0b3ca;
+  --line: #3f3449;
+
+  --accent: #c7b8f3;
+  --lavender: #b7a6ec;
+  --lavender-soft: #352d4a;
+  --peach: #f2b39a;
+  --peach-soft: #43302d;
+  --sage: #9bd0b2;
+  --sage-soft: #263831;
+  --rose: #eea7c2;
+  --rose-soft: #432c3a;
+  --butter: #f0d38a;
+  --butter-soft: #3d3526;
+
+  --shadow-color: 0 0 0;
+  --paper-dot: rgb(255 255 255 / 0.035);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-lavender: var(--lavender);
+  --color-lavender-soft: var(--lavender-soft);
+  --color-peach: var(--peach);
+  --color-peach-soft: var(--peach-soft);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-rose: var(--rose);
+  --color-rose-soft: var(--rose-soft);
+  --color-butter: var(--butter);
+  --color-butter-soft: var(--butter-soft);
+
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --shadow-soft: 0 12px 32px -14px rgb(var(--shadow-color) / 0.22);
+  --shadow-lift: 0 22px 48px -18px rgb(var(--shadow-color) / 0.3);
+
+  --radius-blob: 2.25rem;
+}

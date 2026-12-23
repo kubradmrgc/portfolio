@@ -1,0 +1,64 @@
+{
+  "hobbies": [
+    {
+      "id": "hobby-yoga",
+      "title": {
+        "tr": "Yoga",
+        "en": "Yoga"
+      },
+      "description": {
+        "tr": "Düzenli yoga pratiği ile zihin-beden dengesini korumayı seviyorum.",
+        "en": "I enjoy maintaining mind-body balance through regular yoga practice."
+      },
+      "icon": "person-standing"
+    },
+    {
+      "id": "hobby-resim",
+      "title": {
+        "tr": "Resim",
+        "en": "Painting"
+      },
+      "description": {
+        "tr": "Boş zamanlarımda resim yaparak yaratıcılığımı ifade ediyorum.",
+        "en": "I express my creativity through painting in my free time."
+      },
+      "icon": "palette"
+    },
+    {
+      "id": "hobby-el-sanatlari",
+      "title": {
+        "tr": "El Sanatları",
+        "en": "Handicrafts"
+      },
+      "description": {
+        "tr": "El sanatları ile üretken ve yaratıcı aktivitelerle ilgileniyorum.",
+        "en": "I enjoy productive and creative activities through handicrafts."
+      },
+      "icon": "scissors"
+    },
+    {
+      "id": "hobby-kamp",
+      "title": {
+        "tr": "Kamp",
+        "en": "Camping"
+      },
+      "description": {
+        "tr": "Doğada kamp yaparak doğayla iç içe vakit geçirmeyi seviyorum.",
+        "en": "I love spending time in nature through camping."
+      },
+      "icon": "tent"
+    },
+    {
+      "id": "hobby-kitap",
+      "title": {
+        "tr": "Kitap Okuma",
+        "en": "Reading"
+      },
+      "description": {
+        "tr": "Farklı türlerde kitap okuyarak kendimi geliştirmeyi sürdürüyorum.",
+        "en": "I continue to grow by reading books across different genres."
+      },
+      "icon": "book-open"
+    }
+  ]
+}

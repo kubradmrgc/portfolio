@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="825" viewBox="0 0 800 550" role="img" aria-label="FUBiltag">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d6e4"/>
+      <stop offset="1" stop-color="#d9d2f5"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#3d2f4a" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="550" fill="url(#bg)"/>
+  <rect width="800" height="550" fill="url(#dots)"/>
+  <path d="M-40 430 C120 370 220 490 380 450 C520 415 560 510 840 470 V590 H-40 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M620 -30 C720 10 760 90 840 80 V-30 Z" fill="#ffffff" opacity="0.4"/>
+  <circle cx="170" cy="150" r="60" fill="#b8a6e8" opacity="0.25"/>
+  <g transform="translate(-30 10) scale(0.95)">
+    <path d="M560 380 C560 300 560 260 600 220 M600 220 C640 180 700 170 740 140 M600 220 C590 170 610 130 650 100 M560 300 C520 270 480 260 440 220 M440 220 C420 190 430 150 460 120 M440 220 C400 210 370 190 350 160" stroke="#b8a6e8" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <circle cx="740" cy="140" r="16" fill="#b8a6e8"/><circle cx="650" cy="100" r="14" fill="#b8a6e8"/><circle cx="460" cy="120" r="14" fill="#b8a6e8"/><circle cx="350" cy="160" r="12" fill="#b8a6e8"/></g>
+  <text x="110" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#3d2f4a">FUBiltag</text>
+  <text x="112" y="436" font-family="'Courier New', monospace" font-size="17" fill="#3d2f4a" opacity="0.65">research · simulation</text>
+</svg>

@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "title": "Kübra Demirgüç | Full Stack Geliştirici",
+    "description": "Kübra Demirgüç'ün kişisel portfolyosu: AI destekli backend, veri hatları ve full-stack projeler."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "projects": "Projeler",
+    "hobbies": "Hobiler",
+    "about": "Hakkımda",
+    "contact": "İletişim",
+    "menu": "Menü"
+  },
+  "hero": {
+    "greeting": "Merhaba, ben",
+    "ctaProjects": "Projelerimi Gör",
+    "ctaContact": "İletişime Geç",
+    "available": "Staj ve iş fırsatlarına açığım",
+    "currentlyBuilding": "Şu an üzerinde çalıştıklarım",
+    "viewAllProjects": "Bütün projelerimi gör"
+  },
+  "home": {
+    "featuredSubtitle": "Son dönemde en çok emek verdiğim işler.",
+    "skillsTitle": "Neler kullanıyorum?",
+    "skillsSubtitle": "Backend'den veriye, arayüzden masaüstüne günlük araç kutum.",
+    "ctaTitle": "Birlikte bir şeyler üretelim mi?",
+    "ctaSubtitle": "Staj, proje veya sadece bir merhaba için yazabilirsin.",
+    "ctaButton": "Bana yaz"
+  },
+  "sections": {
+    "featuredProjects": "Öne Çıkan Projeler",
+    "allProjects": "Projeler",
+    "hobbies": "Hobilerim",
+    "about": "Hakkımda",
+    "contact": "İletişim",
+    "skills": "Yetenekler"
+  },
+  "aboutPage": {
+    "eyebrow": "Tanışalım",
+    "workTitle": "Deneyim",
+    "learningTitle": "Sertifikalar ve Programlar",
+    "educationTitle": "Eğitim"
+  },
+  "experienceTypes": {
+    "work": "İş",
+    "internship": "Staj",
+    "bootcamp": "Bootcamp",
+    "certificate": "Sertifika"
+  },
+  "contact": {
+    "description": "Bir proje, staj veya iş birliği için bana ulaşabilirsin. Genelde bir gün içinde dönüyorum.",
+    "email": "E-posta",
+    "social": "Sosyal Medya",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "noSocial": "Sosyal medya linkleri yakında eklenecek."
+  },
+  "contactPage": {
+    "eyebrow": "Merhaba de",
+    "cvTitle": "Özgeçmiş",
+    "cvSubtitle": "Deneyim ve projelerimin tek sayfalık özeti."
+  },
+  "project": {
+    "liveDemo": "Canlı Demo",
+    "sourceCode": "Kaynak Kod",
+    "technologies": "Teknolojiler",
+    "details": "Detaylar",
+    "highlights": "Öne çıkanlar",
+    "role": "Rolüm",
+    "team": "Ekip",
+    "year": "Yıl",
+    "status": "Durum",
+    "gallery": "Ekran görüntüleri",
+    "subprojects": "Uygulamalar",
+    "back": "Tüm projeler",
+    "previous": "Önceki proje",
+    "next": "Sonraki proje"
+  },
+  "status": {
+    "completed": "Tamamlandı",
+    "inProgress": "Devam ediyor"
+  },
+  "categories": {
+    "all": "Hepsi",
+    "fullStack": "Full Stack",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "aiData": "Veri & AI",
+    "desktop": "Masaüstü",
+    "research": "Araştırma",
+    "security": "Güvenlik"
+  },
+  "hobbiesPage": {
+    "eyebrow": "Ekranın dışında",
+    "subtitle": "Kodlamanın ötesinde, beni besleyen ve yaratıcılığımı canlı tutan uğraşlar."
+  },
+  "projectsPage": {
+    "eyebrow": "Atölyem",
+    "subtitle": "AI destekli backend'lerden veri hatlarına, araştırma prototiplerinden masaüstü uygulamalarına kadar ürettiğim işler.",
+    "empty": "Bu kategoride henüz proje yok.",
+    "cta": {
+      "title": "Aklında bir proje mi var?",
+      "subtitle": "Yeni fikirleri konuşmayı çok severim.",
+      "button": "İletişime Geç"
+    }
+  },
+  "cv": {
+    "download": "CV İndir"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "madeWith": "Next.js ve biraz pastel boya ile yapıldı."
+  },
+  "theme": {
+    "light": "Açık tema",
+    "dark": "Koyu tema",
+    "toggle": "Tema değiştir"
+  },
+  "language": {
+    "switch": "Dil değiştir"
+  }
+}

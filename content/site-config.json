@@ -1,0 +1,54 @@
+{
+  "name": "Kübra Demirgüç",
+  "title": {
+    "tr": "Full Stack Geliştirici",
+    "en": "Full Stack Developer"
+  },
+  "bio": {
+    "tr": "Fırat Üniversitesi Yazılım Mühendisliği öğrencisiyim. AI destekli backend servisleri, veri hatları ve uçtan uca çalışan full-stack uygulamalar geliştiriyorum. Sade arayüzleri, okunabilir kodu ve ekipçe üretmeyi seviyorum.",
+    "en": "Software Engineering student at Fırat University. I build AI-assisted backend services, data pipelines, and end-to-end full-stack applications. I love clean interfaces, readable code, and building things as a team."
+  },
+  "email": "kubradmrgc965@gmail.com",
+  "social": {
+    "github": "https://github.com/kubradmrgc",
+    "linkedin": "https://www.linkedin.com/in/k%C3%BCbra-demirg%C3%BC%C3%A7-8a058728b"
+  },
+  "cvUrl": "/cv/kubra-demirguc-cv.pdf",
+  "currentFocus": ["akilli-cve-analizi", "fubiltag-metastaz-simulasyonu", "qubit"],
+  "skills": [
+    {
+      "id": "languages",
+      "title": { "tr": "Diller", "en": "Languages" },
+      "items": ["C#", "Python", "TypeScript", "JavaScript", "Go", "Java", "PHP", "SQL"]
+    },
+    {
+      "id": "backend",
+      "title": { "tr": "Backend", "en": "Backend" },
+      "items": ["ASP.NET Core", "FastAPI", "Laravel", "REST APIs", "SignalR", "Kafka"]
+    },
+    {
+      "id": "frontend",
+      "title": { "tr": "Frontend & Mobil", "en": "Frontend & Mobile" },
+      "items": ["React", "Next.js", "Angular", "Tailwind CSS", "React Native", "WinForms"]
+    },
+    {
+      "id": "data-ai",
+      "title": { "tr": "Veri & AI", "en": "Data & AI" },
+      "items": ["PostgreSQL", "pgvector", "SQL Server", "MongoDB", "Redis", "Informatica", "OpenCV", "Ollama"]
+    },
+    {
+      "id": "tools",
+      "title": { "tr": "Araçlar", "en": "Tools" },
+      "items": ["Git", "GitHub Actions", "Docker", "Kubernetes", "pytest"]
+    },
+    {
+      "id": "spoken",
+      "title": { "tr": "Dil becerileri", "en": "Spoken languages" },
+      "items": [
+        { "tr": "Türkçe (Ana dil)", "en": "Turkish (Native)" },
+        { "tr": "İngilizce (B2)", "en": "English (B2)" },
+        { "tr": "Almanca (A1)", "en": "German (A1)" }
+      ]
+    }
+  ]
+}

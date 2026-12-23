@@ -1,0 +1,44 @@
+{
+  "education": [
+    {
+      "id": "edu-firat",
+      "degree": {
+        "tr": "Yazılım Mühendisliği / Lisans",
+        "en": "Software Engineering / Bachelor's"
+      },
+      "school": {
+        "tr": "Fırat Üniversitesi",
+        "en": "Fırat University"
+      },
+      "period": {
+        "tr": "2023 – 2027",
+        "en": "2023 – 2027"
+      },
+      "description": {
+        "tr": "4. sınıf öğrencisi. Yazılım mimarisi, veri ve full-stack geliştirme odaklı eğitim alıyorum.",
+        "en": "4th-year student. Focusing on software architecture, data, and full-stack development."
+      },
+      "order": 1
+    },
+    {
+      "id": "edu-lise",
+      "degree": {
+        "tr": "Fen Lisesi",
+        "en": "Science High School"
+      },
+      "school": {
+        "tr": "Kahta BİST Fen Lisesi",
+        "en": "Kahta BİST Science High School"
+      },
+      "period": {
+        "tr": "2018 – 2022",
+        "en": "2018 – 2022"
+      },
+      "description": {
+        "tr": "Mezun.",
+        "en": "Graduated."
+      },
+      "order": 2
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "title": "Kübra Demirgüç | Full Stack Developer",
+    "description": "Personal portfolio of Kübra Demirgüç: AI-assisted backends, data pipelines, and full-stack projects."
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "hobbies": "Hobbies",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "ctaProjects": "See My Projects",
+    "ctaContact": "Get in Touch",
+    "available": "Open to internships and job opportunities",
+    "currentlyBuilding": "Currently building",
+    "viewAllProjects": "See all projects"
+  },
+  "home": {
+    "featuredSubtitle": "The work I've poured the most into lately.",
+    "skillsTitle": "What I work with",
+    "skillsSubtitle": "My everyday toolbox, from backend to data, interfaces to desktop.",
+    "ctaTitle": "Shall we build something together?",
+    "ctaSubtitle": "Reach out for an internship, a project, or just to say hi.",
+    "ctaButton": "Write to me"
+  },
+  "sections": {
+    "featuredProjects": "Featured Projects",
+    "allProjects": "Projects",
+    "hobbies": "My Hobbies",
+    "about": "About Me",
+    "contact": "Contact",
+    "skills": "Skills"
+  },
+  "aboutPage": {
+    "eyebrow": "Nice to meet you",
+    "workTitle": "Experience",
+    "learningTitle": "Certificates & Programs",
+    "educationTitle": "Education"
+  },
+  "experienceTypes": {
+    "work": "Work",
+    "internship": "Internship",
+    "bootcamp": "Bootcamp",
+    "certificate": "Certificate"
+  },
+  "contact": {
+    "description": "Reach out about a project, internship, or collaboration. I usually reply within a day.",
+    "email": "Email",
+    "social": "Social",
+    "copy": "Copy",
+    "copied": "Copied",
+    "noSocial": "Social links coming soon."
+  },
+  "contactPage": {
+    "eyebrow": "Say hello",
+    "cvTitle": "Résumé",
+    "cvSubtitle": "A one-page summary of my experience and projects."
+  },
+  "project": {
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code",
+    "technologies": "Technologies",
+    "details": "Details",
+    "highlights": "Highlights",
+    "role": "My role",
+    "team": "Team",
+    "year": "Year",
+    "status": "Status",
+    "gallery": "Screenshots",
+    "subprojects": "Apps",
+    "back": "All projects",
+    "previous": "Previous project",
+    "next": "Next project"
+  },
+  "status": {
+    "completed": "Completed",
+    "inProgress": "In progress"
+  },
+  "categories": {
+    "all": "All",
+    "fullStack": "Full Stack",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "aiData": "Data & AI",
+    "desktop": "Desktop",
+    "research": "Research",
+    "security": "Security"
+  },
+  "hobbiesPage": {
+    "eyebrow": "Away from the screen",
+    "subtitle": "Beyond coding, the things that recharge me and keep my creativity alive."
+  },
+  "projectsPage": {
+    "eyebrow": "My workshop",
+    "subtitle": "Things I've built, from AI-assisted backends and data pipelines to research prototypes and desktop apps.",
+    "empty": "No projects in this category yet.",
+    "cta": {
+      "title": "Have a project in mind?",
+      "subtitle": "I love talking about new ideas.",
+      "button": "Get in Touch"
+    }
+  },
+  "cv": {
+    "download": "Download CV"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "madeWith": "Made with Next.js and a little pastel paint."
+  },
+  "theme": {
+    "light": "Light theme",
+    "dark": "Dark theme",
+    "toggle": "Toggle theme"
+  },
+  "language": {
+    "switch": "Switch language"
+  }
+}

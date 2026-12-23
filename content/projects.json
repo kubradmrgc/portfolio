@@ -1,0 +1,456 @@
+{
+  "projects": [
+    {
+      "id": "akilli-cve-analizi",
+      "slug": "akilli-cve-analizi",
+      "title": {
+        "tr": "Akıllı CVE Analizi",
+        "en": "Smart CVE Analysis"
+      },
+      "description": {
+        "tr": "NVD'den CVE çeken, AI ile özetleyip risk skoru veren, panelde önceliklendiren ve kritik kayıtları Telegram'a ileten güvenlik asistanı.",
+        "en": "Security assistant that pulls CVEs from NVD, summarizes and scores them with AI, prioritizes them on a dashboard, and forwards critical ones to Telegram."
+      },
+      "longDescription": {
+        "tr": "Modüler monolit mimaride (Route → Service → Repository) geliştirildi. Artımlı NVD senkronizasyonu, Ollama tabanlı AI özetleri, pgvector ile yerel embedding ve RAG destekli bir çözüm asistanı içerir. 'Sistemim' ekranı makinenin envanterini çıkarıp CPE eşleştirmesiyle ilgili CVE'leri listeler.",
+        "en": "Built as a modular monolith (Route → Service → Repository). Includes incremental NVD sync, Ollama-based AI summaries, local embeddings with pgvector, and a RAG-backed remediation assistant. The 'My System' view inventories the local machine and lists matching CVEs via CPE matching."
+      },
+      "highlights": {
+        "tr": [
+          "Artımlı NVD senkronizasyonu ve zamanlanmış toplayıcılar",
+          "CVSS, EPSS/KEV ve OS modeline dayalı açıklanabilir risk skoru",
+          "Kayıtlı analizlere dayanan sohbet asistanı (PoC üretmez)",
+          "Kritik CVE'ler için tekrar etmeyen Telegram bildirim kuyruğu"
+        ],
+        "en": [
+          "Incremental NVD sync with scheduled collectors",
+          "Explainable risk score based on CVSS, EPSS/KEV, and an OS model",
+          "Chat assistant grounded in stored analyses (no PoC generation)",
+          "De-duplicated Telegram notification queue for critical CVEs"
+        ]
+      },
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "Ollama",
+        "React",
+        "Tailwind CSS",
+        "Docker"
+      ],
+      "image": "/projects/akilli-cve-analizi/dashboard.png",
+      "gallery": [
+        "/projects/akilli-cve-analizi/dashboard.png",
+        "/projects/akilli-cve-analizi/cve-list.png",
+        "/projects/akilli-cve-analizi/cve-detail.png",
+        "/projects/akilli-cve-analizi/chat.png",
+        "/projects/akilli-cve-analizi/system.png"
+      ],
+      "githubUrl": "https://github.com/kubradmrgc/akilli-cve-analizi",
+      "featured": true,
+      "order": 1,
+      "category": "ai-data",
+      "year": "2026",
+      "status": "completed",
+      "role": {
+        "tr": "Tek geliştirici · Prodrom ITC Solutions stajı",
+        "en": "Solo developer · Prodrom ITC Solutions internship"
+      }
+    },
+    {
+      "id": "fubiltag",
+      "slug": "fubiltag-metastaz-simulasyonu",
+      "title": {
+        "tr": "FUBiltag — Karaciğer Metastaz Simülasyonu",
+        "en": "FUBiltag — Liver Metastasis Simulation"
+      },
+      "description": {
+        "tr": "Hastanın BT görüntüsünden portal ven çizgesi çıkarıp tümör hücrelerinin yayılımını simüle eden ve kolorektal kanserde organ bazlı metastaz riskini tahmin eden araştırma prototipi.",
+        "en": "Research prototype that extracts a portal vein graph from a patient's CT scan, simulates tumor cell spread, and predicts organ-level metastasis risk in colorectal cancer."
+      },
+      "longDescription": {
+        "tr": "Fırat Üniversitesi'nde 4 kişilik ekip ve 6 sprint ile yürütülen proje iki parçadan oluşur: damar ağacında rastgele yürüyüşle 8 Couinaud segmentinin olasılık aralıklarını hesaplayan simülasyon ve yaş, primer yer, TMB, MSI ve mutasyonlardan organ başına metastaz olasılığı çıkaran, MSK-MET ile eğitilip tarayıcıda çalışan model.",
+        "en": "Run at Fırat University by a 4-person team over 6 sprints, the project has two parts: a simulation that random-walks the vessel tree to estimate probability intervals for the 8 Couinaud segments, and a browser-run model trained on MSK-MET that predicts per-organ metastasis probability from age, primary site, TMB, MSI, and mutations."
+      },
+      "highlights": {
+        "tr": [
+          "Segmentasyon maskesinden damar çizgesi çıkarımı ve segment ataması",
+          "MSK-MET verisiyle eğitilen hastaya koşullu organ riski modeli",
+          "JSON şemalarıyla sözleşmeli ekip içi veri teslimi",
+          "PR + CI zorunlu, korumalı main dalı ile ekip çalışması"
+        ],
+        "en": [
+          "Vessel graph extraction from segmentation masks and segment assignment",
+          "Patient-conditioned organ risk model trained on MSK-MET",
+          "Contract-based team hand-offs via versioned JSON schemas",
+          "Team workflow with protected main, mandatory PRs and CI"
+        ]
+      },
+      "note": {
+        "tr": "Araştırma prototipidir, klinik karar aracı değildir. Yalnızca açık ve anonim veri setleri kullanılır.",
+        "en": "Research prototype, not a clinical decision tool. Only open and anonymized datasets are used."
+      },
+      "technologies": [
+        "Python",
+        "NumPy",
+        "nnU-Net",
+        "JSON Schema",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "image": "/projects/covers/fubiltag.svg",
+      "githubUrl": "https://github.com/Weli-byte/FUBiltagteam",
+      "featured": true,
+      "order": 2,
+      "category": "research",
+      "year": "2026",
+      "status": "in-progress",
+      "role": {
+        "tr": "Damar çizgesi, segment ataması ve organ riski modeli",
+        "en": "Vessel graph, segment assignment and organ risk model"
+      },
+      "team": {
+        "tr": "4 kişilik ekip · 6 sprint",
+        "en": "4-person team · 6 sprints"
+      }
+    },
+    {
+      "id": "qubit",
+      "slug": "qubit",
+      "title": {
+        "tr": "QubIT",
+        "en": "QubIT"
+      },
+      "description": {
+        "tr": "Her cevaptan sonra hap bilgi sunan, dinamik zorluk ayarı ve gerçek zamanlı liderlik tablosu olan IT odaklı quiz platformu.",
+        "en": "IT-focused quiz platform with bite-sized insights after every answer, dynamic difficulty adjustment, and a real-time leaderboard."
+      },
+      "longDescription": {
+        "tr": "Go ile yazılmış çekirdek API, Python FastAPI kişiselleştirme servisi, MongoDB soru havuzu, PostgreSQL ilişkisel veri, Redis önbellek ve Kafka olay akışı üzerine kurulu mikroservis mimarisi. React Native mobil istemci, Prometheus gözlemlenebilirliği ve Kubernetes manifestleri içerir.",
+        "en": "Microservice architecture with a Go core API, a Python FastAPI personalization service, a MongoDB question bank, PostgreSQL for relational data, Redis caching, and Kafka events. Includes a React Native mobile client, Prometheus observability, and Kubernetes manifests."
+      },
+      "highlights": {
+        "tr": [
+          "IRT-lite tabanlı dinamik zorluk (Süperpozisyon modu)",
+          "Kafka olaylarıyla zayıf konu tespiti ve kişiselleştirme",
+          "100 seçilmiş Türkçe IT sorusu ve CMS admin API",
+          "Prometheus metrikleri, k6 testleri ve Kubernetes (HPA) hazırlığı"
+        ],
+        "en": [
+          "IRT-lite dynamic difficulty (Superposition mode)",
+          "Weak-topic detection and personalization via Kafka events",
+          "100 curated Turkish IT questions and a CMS admin API",
+          "Prometheus metrics, k6 tests and Kubernetes (HPA) readiness"
+        ]
+      },
+      "technologies": [
+        "Go",
+        "FastAPI",
+        "MongoDB",
+        "PostgreSQL",
+        "Redis",
+        "Kafka",
+        "React Native",
+        "Kubernetes"
+      ],
+      "image": "/projects/covers/qubit.svg",
+      "githubUrl": "https://github.com/kubradmrgc/QubIT",
+      "featured": true,
+      "order": 3,
+      "category": "backend",
+      "year": "2026",
+      "status": "in-progress"
+    },
+    {
+      "id": "aktar-otomasyonu",
+      "slug": "aktar-otomasyonu",
+      "title": {
+        "tr": "Aktar Otomasyonu (DevaSoft)",
+        "en": "Herbalist Automation (DevaSoft)"
+      },
+      "description": {
+        "tr": "Ürün, stok, sipariş ve satış yönetimini AI destekli içerik üretimiyle birleştiren aktar ve eczane otomasyonu masaüstü uygulaması.",
+        "en": "Desktop automation app for herbalists and pharmacies combining product, stock, order and sales management with AI-assisted content generation."
+      },
+      "longDescription": {
+        "tr": "DevExpress WinForms arayüzü ve SQL Server stored procedure'leri üzerine kurulu katmanlı bir C# uygulaması. Barkod okuma, ürün görselleri, kategori/marka yönetimi ve stok hareket takibi içerir.",
+        "en": "Layered C# application built on a DevExpress WinForms UI and SQL Server stored procedures. Includes barcode scanning, product images, category/brand management and stock movement tracking."
+      },
+      "highlights": {
+        "tr": [
+          "Ürün kartı, katalog ve barkod yönetimi",
+          "Stok giriş/çıkış hareketleri ve sipariş takibi",
+          "AI destekli ürün içeriği üretimi",
+          "Özel tema sistemiyle modern DevExpress arayüzü"
+        ],
+        "en": [
+          "Product cards, catalog and barcode management",
+          "Stock in/out movements and order tracking",
+          "AI-assisted product content generation",
+          "Modern DevExpress UI with a custom theme system"
+        ]
+      },
+      "technologies": [
+        "C#",
+        ".NET Framework",
+        "DevExpress WinForms",
+        "SQL Server",
+        "ADO.NET"
+      ],
+      "image": "/projects/covers/aktar-otomasyonu.svg",
+      "githubUrl": "https://github.com/kubradmrgc/AktarOtomasyonu-DevaSoft",
+      "featured": false,
+      "order": 4,
+      "category": "desktop",
+      "year": "2026",
+      "status": "in-progress"
+    },
+    {
+      "id": "sigorta-dwh",
+      "slug": "sigorta-veri-ambari",
+      "title": {
+        "tr": "Sigorta Veri Ambarı",
+        "en": "Insurance Data Warehouse"
+      },
+      "description": {
+        "tr": "Sigorta işlem verisini Informatica Cloud ile OLTP → Staging → DWH → Datamart katmanlarına taşıyan ve on analitik sorguyu raporlayan veri ambarı hattı.",
+        "en": "Data warehouse pipeline moving insurance transaction data through OLTP → Staging → DWH → Datamart layers with Informatica Cloud and reporting ten analytical queries."
+      },
+      "longDescription": {
+        "tr": "Komtaş stajında geliştirdiğim bitirme çalışması. Informatica Cloud Data Integration mapping'leri yerel Secure Agent üzerinde MySQL 8 hedefine kuruldu; aynı model şemalı PostgreSQL sürümüyle de hazırlandı.",
+        "en": "Capstone project built during my Komtaş internship. Informatica Cloud Data Integration mappings run on a local Secure Agent against MySQL 8; the same model is also available as a schema-based PostgreSQL version."
+      },
+      "highlights": {
+        "tr": [
+          "Katmanlı model: stg_*, dwh_* ve dm_* tabloları",
+          "26 mapping task ve doğrulanmış taskflow",
+          "Q1–Q10 analitik sorguların Datamart tablolarına yazılması",
+          "MySQL ve PostgreSQL için paralel şema sürümleri"
+        ],
+        "en": [
+          "Layered model: stg_*, dwh_* and dm_* tables",
+          "26 mapping tasks and a validated taskflow",
+          "Q1–Q10 analytical queries written to Datamart tables",
+          "Parallel schema versions for MySQL and PostgreSQL"
+        ]
+      },
+      "technologies": [
+        "Informatica CDI",
+        "MySQL",
+        "PostgreSQL",
+        "SQL",
+        "ETL"
+      ],
+      "image": "/projects/sigorta-veri-ambari/q1-grid.png",
+      "gallery": [
+        "/projects/sigorta-veri-ambari/taskflow.png",
+        "/projects/sigorta-veri-ambari/mapping-stg-policy.png",
+        "/projects/sigorta-veri-ambari/mapping-tasks.png",
+        "/projects/sigorta-veri-ambari/q1-grid.png",
+        "/projects/sigorta-veri-ambari/q8-grid.png"
+      ],
+      "githubUrl": "https://github.com/kubradmrgc/sigorta-dwh-pipeline",
+      "featured": false,
+      "order": 5,
+      "category": "ai-data",
+      "year": "2026",
+      "status": "completed",
+      "role": {
+        "tr": "Komtaş stajı",
+        "en": "Komtaş internship"
+      }
+    },
+    {
+      "id": "terravision",
+      "slug": "terravision",
+      "title": {
+        "tr": "TerraVision",
+        "en": "TerraVision"
+      },
+      "description": {
+        "tr": "JWT kimlik doğrulama, ürün/sipariş/sepet yönetimi, randevu ve AR modülleri içeren ASP.NET Core REST API. SignalR ile gerçek zamanlı senkronizasyon; Next.js ve React Native istemcileri.",
+        "en": "ASP.NET Core REST API with JWT auth, product/order/cart management, appointments, and AR modules. Real-time sync via SignalR; Next.js and React Native clients."
+      },
+      "longDescription": {
+        "tr": "SQL Server ve Redis önbellekleme, repository pattern ve katmanlı mimari ile geliştirilen full-stack platform projesi.",
+        "en": "Full-stack platform built with SQL Server, Redis caching, repository pattern, and layered architecture."
+      },
+      "technologies": [
+        "C#",
+        "ASP.NET Core",
+        "SQL Server",
+        "Redis",
+        "SignalR",
+        "Next.js",
+        "React Native"
+      ],
+      "image": "/projects/covers/terravision.svg",
+      "githubUrl": "https://github.com/kubradmrgc/TerraVision",
+      "featured": false,
+      "order": 6,
+      "category": "full-stack",
+      "year": "2026",
+      "status": "completed"
+    },
+    {
+      "id": "ymh219",
+      "slug": "ymh219-masaustu-uygulamalari",
+      "title": {
+        "tr": "YMH219 Masaüstü Uygulamaları",
+        "en": "YMH219 Desktop Apps"
+      },
+      "description": {
+        "tr": "Nesne Tabanlı Programlama dersi için C# ve Windows Forms ile geliştirdiğim beş uygulama: sohbet, konuşma tanıma, yüz tanıma, oyun ve klavye olay kaydedici.",
+        "en": "Five apps built with C# and Windows Forms for an Object-Oriented Programming course: chat, speech recognition, face recognition, a game, and a key event logger."
+      },
+      "longDescription": {
+        "tr": "Her uygulama ayrı bir depoda, kendi README'si ve ekran görüntüleriyle yer alıyor. TCP ağ programlama, çevrimdışı konuşma tanıma, OpenCV ile görüntü işleme ve GDI+ ile oyun döngüsü gibi farklı konuları kapsıyor.",
+        "en": "Each app lives in its own repository with a README and screenshots. They cover TCP networking, offline speech recognition, image processing with OpenCV, and a GDI+ game loop."
+      },
+      "technologies": [
+        "C#",
+        ".NET 9",
+        "Windows Forms",
+        "OpenCvSharp",
+        "Vosk",
+        "NAudio",
+        "TCP"
+      ],
+      "image": "/projects/ymh219/chat-sunucu.png",
+      "gallery": [
+        "/projects/ymh219/chat-sunucu.png",
+        "/projects/ymh219/chat-istemci.png",
+        "/projects/ymh219/speech-tanima.png",
+        "/projects/ymh219/speech-seslendirme.png",
+        "/projects/ymh219/flappy-oyun.png",
+        "/projects/ymh219/keylogger-kayit.png"
+      ],
+      "githubUrl": "https://github.com/kubradmrgc?tab=repositories&q=YMH219",
+      "featured": false,
+      "order": 7,
+      "category": "desktop",
+      "year": "2026",
+      "status": "completed",
+      "subprojects": [
+        {
+          "title": "Chat App",
+          "description": {
+            "tr": "TcpListener/TcpClient ile istemci-sunucu sohbet; özel mesaj ve çevrimiçi kullanıcı listesi.",
+            "en": "Client-server chat with TcpListener/TcpClient; private messages and online user list."
+          },
+          "githubUrl": "https://github.com/kubradmrgc/YMH219-ChatApp"
+        },
+        {
+          "title": "Speech App",
+          "description": {
+            "tr": "Metni seslendirme ve Vosk ile internetsiz Türkçe konuşma tanıma.",
+            "en": "Text-to-speech and offline Turkish speech recognition with Vosk."
+          },
+          "githubUrl": "https://github.com/kubradmrgc/YMH219-SpeechApp"
+        },
+        {
+          "title": "Face Recognition",
+          "description": {
+            "tr": "Haar cascade ile yüz algılama ve LBPH ile yüz tanıma.",
+            "en": "Face detection with Haar cascades and recognition with LBPH."
+          },
+          "githubUrl": "https://github.com/kubradmrgc/YMH219-FaceRecognition"
+        },
+        {
+          "title": "Flappy Bird",
+          "description": {
+            "tr": "Timer tabanlı oyun döngüsü ve GDI+ çizimiyle Flappy Bird benzeri oyun.",
+            "en": "Flappy Bird-style game with a timer-based loop and GDI+ rendering."
+          },
+          "githubUrl": "https://github.com/kubradmrgc/YMH219-FlappyBird"
+        },
+        {
+          "title": "Key Event Logger",
+          "description": {
+            "tr": "Yalnızca uygulama odaktayken klavye olaylarını listeleyen eğitsel kaydedici.",
+            "en": "Educational logger that lists key events only while the app is focused."
+          },
+          "githubUrl": "https://github.com/kubradmrgc/YMH219-KeyEventLogger"
+        }
+      ]
+    },
+    {
+      "id": "omdb-project",
+      "slug": "omdb-film-ara",
+      "title": {
+        "tr": "OMDB Film Ara",
+        "en": "OMDB Movie Search"
+      },
+      "description": {
+        "tr": "OMDB API ile film arayan, filtreleyen ve detay sayfası sunan responsive tek sayfalık web uygulaması. URL ve localStorage ile arama kalıcılığı.",
+        "en": "Responsive single-page app for searching and filtering movies via the OMDB API, with detail pages and search persistence via URL and localStorage."
+      },
+      "technologies": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "OMDB API",
+        "GitHub Pages"
+      ],
+      "image": "/projects/covers/omdb.svg",
+      "liveUrl": "https://kubradmrgc.github.io/omdb-project/",
+      "githubUrl": "https://github.com/kubradmrgc/omdb-project",
+      "featured": false,
+      "order": 8,
+      "category": "frontend",
+      "year": "2025",
+      "status": "completed"
+    },
+    {
+      "id": "web-lab-hello",
+      "slug": "web-lab",
+      "title": {
+        "tr": "Web Lab — Responsive Portfolio",
+        "en": "Web Lab — Responsive Portfolio"
+      },
+      "description": {
+        "tr": "React ve TypeScript ile geliştirilen, mobile-first CSS, design token'lar ve fluid typography kullanan portfolyo laboratuvar projesi. Lighthouse erişilebilirlik: 96.",
+        "en": "Portfolio lab project built with React and TypeScript, using mobile-first CSS, design tokens, and fluid typography. Lighthouse accessibility score: 96."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "CSS Grid",
+        "Flexbox"
+      ],
+      "image": "/projects/covers/web-lab.svg",
+      "githubUrl": "https://github.com/kubradmrgc/web-lab-hello",
+      "featured": false,
+      "order": 9,
+      "category": "frontend",
+      "year": "2025",
+      "status": "completed"
+    },
+    {
+      "id": "bilgi-sistemleri-guvenligi",
+      "slug": "bilgi-sistemleri-guvenligi",
+      "title": {
+        "tr": "Bilgi Sistemleri Güvenliği",
+        "en": "Information Systems Security"
+      },
+      "description": {
+        "tr": "Rastgele sayı üreteci (PRNG) üzerine teknik analiz raporu ve bilgi sistemleri güvenliği dersi kapsamında akademik çalışma.",
+        "en": "Technical analysis report on pseudorandom number generators (PRNG) as part of an information systems security course."
+      },
+      "technologies": [
+        "Security",
+        "Cryptography",
+        "Technical Writing"
+      ],
+      "image": "/projects/covers/security.svg",
+      "githubUrl": "https://github.com/kubradmrgc/bilgiSistemleriG-venli-i",
+      "featured": false,
+      "order": 10,
+      "category": "security",
+      "year": "2025",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,15 +1,37 @@
 # Kübra Demirgüç — Portfolio
 
-Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl ile geliştirildi. Statik olarak dışa aktarılır; aynı kod hem GitHub Pages'te ([kubradmrgc.github.io/portfolio](https://kubradmrgc.github.io/portfolio/)) hem Vercel'de çalışır.
+Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl ile geliştirildi. Aynı kod iki yerde yayınlanır:
+
+- **Vercel:** [portfolio-three-iota-usi466y0m6.vercel.app](https://portfolio-three-iota-usi466y0m6.vercel.app/tr/)
+- **GitHub Pages:** [kubradmrgc.github.io/portfolio](https://kubradmrgc.github.io/portfolio/)
 
 ## Özellikler
 
 - TR / EN çok dilli destek (`/tr`, `/en`)
 - İçerik JSON dosyalarından yönetilir; kod değiştirmeden proje, deneyim ve beceri eklenebilir
-- Her proje için statik olarak üretilen detay sayfası (`/[locale]/projects/[slug]`)
+- Her proje için statik olarak üretilen detay sayfası (`/[locale]/projects/[slug]`): ekran görüntüsü galerisi, öne çıkanlar, rol ve ekip bilgisi, önceki/sonraki proje
+- Proje sayfasında kategoriye göre filtreleme
 - Pastel tonlu, yumuşak formlu tasarım; açık tema varsayılan, koyu tema isteğe bağlı
-- Kaydırınca beliren animasyonlar (`prefers-reduced-motion` destekli)
+- Ana sayfada çapraz kurdele şeklinde kayan teknoloji bandı (fareyle üzerine gelince durur)
+- Kaydırınca beliren animasyonlar; hareketi azaltma tercihinde tüm animasyonlar kapanır
 - SEO: sitemap (proje sayfaları dahil), robots, Open Graph
+
+## Projeler
+
+| Proje | Alan | Durum |
+|-------|------|-------|
+| Akıllı CVE Analizi | Veri & AI | Tamamlandı |
+| Fırat Üniversitesi Mevzuat Asistanı | Veri & AI | Devam ediyor |
+| FUBiltag — Karaciğer Metastaz Simülasyonu | Araştırma | Devam ediyor |
+| QubIT | Backend | Devam ediyor |
+| Aktar Otomasyonu (DevaSoft) | Masaüstü | Tamamlandı |
+| Sigorta Veri Ambarı | Veri & AI | Tamamlandı |
+| TerraVision | Full Stack | Tamamlandı |
+| Taksimetre | Frontend | Tamamlandı |
+| ByteHane İçerik Otomasyonu | Veri & AI | Tamamlandı |
+| YMH219 Masaüstü Uygulamaları | Masaüstü | Tamamlandı |
+
+Ekran görüntüleri projelerin kendi README'lerinden alındı; en fazla 1600 piksele küçültülüp JPEG'e çevrildi.
 
 ## Hızlı başlangıç
 
@@ -44,12 +66,20 @@ Tarayıcı: [http://localhost:3000](http://localhost:3000)
 
 - Renk, gölge ve yarıçap token'ları: `src/styles/tokens.css` (`:root` açık, `.dark` koyu tema)
 - Fontlar: Fraunces (başlık), Nunito (gövde), JetBrains Mono (etiket); `next/font/google` ile `src/app/layout.tsx` içinde yüklenir
-- UI bileşenleri: `src/components/ui/` (`Button`, `Card`, `Badge`, `PageHeader`, `BlobDecor`, `BrushUnderline`, `Reveal`)
+- UI bileşenleri: `src/components/ui/` (`Button`, `Card`, `Badge`, `PageHeader`, `BlobDecor`, `BrushUnderline`, `Reveal`, `TechMarquee`)
+- Kayan bant teknolojileri `content/site-config.json` içindeki beceri gruplarından alır (konuşulan diller hariç)
 - Sayfa bileşenleri: `src/components/shells/`
 
 ## Deploy
 
-`next.config.ts` içinde `output: "export"` açık; `npm run build` siteyi `out/` klasörüne statik olarak üretir. Statik yayında sunucu olmadığı için `proxy.ts` kullanılmaz; kök adres tarayıcı diline göre `/tr/` veya `/en/` sayfasına yönlendirir.
+`main` dalına her push'ta site hem GitHub Pages'e hem Vercel'e otomatik yayınlanır. `next.config.ts` ortamı algılar:
+
+| Ortam | Çıktı | Kök adres (`/`) | Görseller |
+|-------|-------|-----------------|-----------|
+| GitHub Pages ve yerel `npm run build` | `output: "export"` ile `out/` klasörüne statik dosyalar | Tarayıcı diline göre `/tr/` veya `/en/` sayfasına yönlendiren statik sayfa | Optimize edilmeden sunulur |
+| Vercel (`VERCEL` değişkeni tanımlı) | Next.js'in Vercel çalışma zamanı | Sunucu tarafında `/tr/` yönlendirmesi | Vercel görsel optimizasyonu |
+
+Statik export sunucu gerektiren özellikleri desteklemediği için `proxy.ts` kullanılmaz.
 
 ### GitHub Pages
 
@@ -60,7 +90,9 @@ Tarayıcı: [http://localhost:3000](http://localhost:3000)
 
 ### Vercel
 
-[vercel.com/new](https://vercel.com/new) üzerinden repoyu içe aktarın; ek ayar gerekmez. Site kökte çalışır ve adres `VERCEL_PROJECT_PRODUCTION_URL` üzerinden otomatik bulunur. Kendi alan adınızı bağlarsanız `NEXT_PUBLIC_SITE_URL` değişkenini o adresle tanımlayın.
+Canlı adres: [portfolio-three-iota-usi466y0m6.vercel.app](https://portfolio-three-iota-usi466y0m6.vercel.app/tr/)
+
+Repo Vercel'e bağlı; ek ayar gerekmez. Site kökte çalışır ve sitemap/Open Graph adresi `VERCEL_PROJECT_PRODUCTION_URL` üzerinden otomatik bulunur. Kendi alan adınızı bağlarsanız `NEXT_PUBLIC_SITE_URL` değişkenini Vercel'de o adresle tanımlayın.
 
 ## Proje yapısı
 
@@ -81,3 +113,4 @@ src/styles/tokens.css            # Tasarım token'ları
 - **Faz 1:** Altyapı ✅
 - **Faz 2:** CV, deneyim, eğitim, SEO, deploy hazırlığı ✅
 - **Faz 3:** Güncel projeler, yumuşak/kişisel yeniden tasarım, proje detay sayfaları ✅
+- **Faz 4:** GitHub Pages + Vercel ikili yayın, README ekran görüntüleriyle yeni projeler (Mevzuat Asistanı, Taksimetre, ByteHane), kayan teknoloji bandı ✅

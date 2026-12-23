@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
-import { getProjectBySlug, getProjects, localize } from "@/lib/content";
+import { getProjectBySlug, getProjects, localize, siteUrl } from "@/lib/content";
 import { ProjectDetailShell } from "@/components/shells/ProjectDetailShell";
 
 type Params = Promise<{ locale: Locale; slug: string }>;
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       title,
       description,
       type: "article",
-      images: [{ url: project.image }],
+      images: [{ url: `${siteUrl}${project.image}` }],
     },
   };
 }

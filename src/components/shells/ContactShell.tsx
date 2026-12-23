@@ -2,7 +2,7 @@ import { ArrowUpRight, Briefcase, Code2, Download, FileText, Mail } from "lucide
 import { getTranslations } from "next-intl/server";
 import { getSiteConfig } from "@/lib/content";
 import { publicFileExists } from "@/lib/public-file";
-import { cn } from "@/lib/utils";
+import { cn, withBasePath } from "@/lib/utils";
 import { toneStyles } from "@/lib/tones";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Button } from "@/components/ui/Button";
@@ -121,7 +121,7 @@ export async function ContactShell() {
             <p className="mt-2 text-ink-soft">{t("cvSubtitle")}</p>
             <div className="mt-auto pt-6">
               {hasCv ? (
-                <Button href={siteConfig.cvUrl!} external download>
+                <Button href={withBasePath(siteConfig.cvUrl!)} external download>
                   <Download className="h-4 w-4" />
                   {tCv("download")}
                 </Button>

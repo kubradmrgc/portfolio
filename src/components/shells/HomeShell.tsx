@@ -11,7 +11,7 @@ import {
 } from "@/lib/content";
 import { toProjectCardData } from "@/lib/project-card";
 import { categoryTone, toneAt, toneStyles } from "@/lib/tones";
-import { cn } from "@/lib/utils";
+import { cn, withBasePath } from "@/lib/utils";
 import type { Locale } from "@/i18n/routing";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -104,7 +104,7 @@ export async function HomeShell({ locale }: HomeShellProps) {
               <div className="animate-blob absolute inset-5 overflow-hidden border-4 border-surface bg-surface-muted [animation-delay:-4s]">
                 {siteConfig.avatar ? (
                   <Image
-                    src={siteConfig.avatar}
+                    src={withBasePath(siteConfig.avatar)}
                     alt={siteConfig.name}
                     fill
                     priority

@@ -8,7 +8,7 @@ import {
   localizeMaybe,
 } from "@/lib/content";
 import { toneAt, toneStyles, type Tone } from "@/lib/tones";
-import { cn } from "@/lib/utils";
+import { cn, withBasePath } from "@/lib/utils";
 import { publicFileExists } from "@/lib/public-file";
 import type { Locale } from "@/i18n/routing";
 import type { Experience, ExperienceType } from "@/types/experience";
@@ -110,7 +110,7 @@ export async function AboutShell({ locale }: AboutShellProps) {
 
       {publicFileExists(siteConfig.cvUrl) && (
         <Reveal className="-mt-6 mb-20">
-          <Button href={siteConfig.cvUrl} external variant="soft" tone="rose" download>
+          <Button href={withBasePath(siteConfig.cvUrl)} external variant="soft" tone="rose" download>
             <Download className="h-4 w-4" />
             {tCv("download")}
           </Button>

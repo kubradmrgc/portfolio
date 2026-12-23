@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { Badge } from "@/components/ui/Badge";
-import { cn } from "@/lib/utils";
+import { cn, withBasePath } from "@/lib/utils";
 import { categoryTone, toneStyles } from "@/lib/tones";
 import type { ProjectCategory, ProjectStatus } from "@/types/project";
 
@@ -51,7 +51,7 @@ export function ProjectCard({
         )}
       >
         <Image
-          src={project.image}
+          src={withBasePath(project.image)}
           alt={project.title}
           fill
           priority={priority}

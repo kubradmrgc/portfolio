@@ -5,7 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { getAdjacentProjects, localize } from "@/lib/content";
 import { categoryMessageKey, statusMessageKey } from "@/lib/project-card";
 import { categoryTone, toneStyles } from "@/lib/tones";
-import { cn } from "@/lib/utils";
+import { cn, withBasePath } from "@/lib/utils";
 import type { Locale } from "@/i18n/routing";
 import type { Project } from "@/types/project";
 import { Badge } from "@/components/ui/Badge";
@@ -93,7 +93,7 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
         <div className={cn("relative overflow-hidden rounded-[2.5rem] p-3 shadow-lift md:p-4", toneStyles[tone].soft)}>
           <div className="relative aspect-[16/9] overflow-hidden rounded-[2rem] bg-surface">
             <Image
-              src={gallery[0]}
+              src={withBasePath(gallery[0])}
               alt={title}
               fill
               priority
@@ -171,7 +171,7 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
                 {gallery.slice(1).map((src, index) => (
                   <a
                     key={src}
-                    href={src}
+                    href={withBasePath(src)}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${title} — ${index + 2}`}
@@ -181,7 +181,7 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
                     )}
                   >
                     <Image
-                      src={src}
+                      src={withBasePath(src)}
                       alt={`${title} — ${index + 2}`}
                       fill
                       className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"

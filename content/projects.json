@@ -224,46 +224,6 @@
       "status": "in-progress"
     },
     {
-      "id": "akredid",
-      "slug": "akredid",
-      "title": {
-        "tr": "akredid",
-        "en": "akredid"
-      },
-      "description": {
-        "tr": "Diploma ve sertifikaların, transkript ya da kişisel veri paylaşılmadan doğrulanabildiği akademik yeterlilik doğrulama ağı. W3C DID ve Verifiable Credential standartlarına dayanıyor.",
-        "en": "Academic credential verification network where diplomas and certificates can be verified without sharing transcripts or personal data. Built on W3C DID and Verifiable Credential standards."
-      },
-      "longDescription": {
-        "tr": "Mezun, üniversitenin imzaladığı belgeyi cüzdanında taşıyor; işveren belgenin gerçek ve iptal edilmemiş olduğunu imzadan doğruluyor. Zincire kişisel veri yazılmıyor; yalnızca DID kaydı, iptal kök özeti ve verici anahtarı tutuluyor. Proje şu an Scrum süreci, mimari karar kayıtları ve KVKK çerçevesiyle kuruluş aşamasında; ilk teknik dilim issuer, cüzdan ve verifier ekranlarından oluşuyor.",
-        "en": "The graduate carries the university-signed credential in a wallet, and the employer verifies from the signature that it's genuine and not revoked. No personal data goes on-chain; only DID records, the revocation root, and the issuer key are stored. The project is currently being set up with a Scrum process, architecture decision records, and a GDPR/KVKK framework; the first technical slice covers the issuer, wallet, and verifier screens."
-      },
-      "technologies": [
-        "W3C DID",
-        "Verifiable Credentials",
-        "Scrum",
-        "ADR"
-      ],
-      "image": "/projects/covers/akredid.svg",
-      "featured": false,
-      "order": 5,
-      "category": "security",
-      "year": "2026",
-      "status": "in-progress",
-      "role": {
-        "tr": "Issuer ve verifier ekranı",
-        "en": "Issuer and verifier screen"
-      },
-      "team": {
-        "tr": "2 kişilik ekip",
-        "en": "Team of 2"
-      },
-      "note": {
-        "tr": "Depo şimdilik gizli; kod iskeleti ilk sprintle birlikte gelecek.",
-        "en": "The repository is private for now; the code skeleton arrives with the first sprint."
-      }
-    },
-    {
       "id": "aktar-otomasyonu",
       "slug": "aktar-otomasyonu",
       "title": {
@@ -302,7 +262,7 @@
       "image": "/projects/covers/aktar-otomasyonu.svg",
       "githubUrl": "https://github.com/kubradmrgc/AktarOtomasyonu-DevaSoft",
       "featured": false,
-      "order": 6,
+      "order": 5,
       "category": "desktop",
       "year": "2026",
       "status": "in-progress"
@@ -353,7 +313,7 @@
       ],
       "githubUrl": "https://github.com/kubradmrgc/sigorta-dwh-pipeline",
       "featured": false,
-      "order": 7,
+      "order": 6,
       "category": "ai-data",
       "year": "2026",
       "status": "completed",
@@ -389,7 +349,7 @@
       "image": "/projects/terravision/hero.jpg",
       "githubUrl": "https://github.com/kubradmrgc/TerraVision",
       "featured": false,
-      "order": 8,
+      "order": 7,
       "category": "full-stack",
       "year": "2026",
       "status": "completed",
@@ -467,7 +427,7 @@
       "liveUrl": "https://kubradmrgc.github.io/taksimetre/",
       "githubUrl": "https://github.com/kubradmrgc/taksimetre",
       "featured": false,
-      "order": 9,
+      "order": 8,
       "category": "frontend",
       "year": "2026",
       "status": "completed"
@@ -497,7 +457,7 @@
       ],
       "image": "/projects/covers/bytehane.svg",
       "featured": false,
-      "order": 10,
+      "order": 9,
       "category": "ai-data",
       "year": "2026",
       "status": "completed"
@@ -539,7 +499,7 @@
       ],
       "githubUrl": "https://github.com/kubradmrgc?tab=repositories&q=YMH219",
       "featured": false,
-      "order": 11,
+      "order": 10,
       "category": "desktop",
       "year": "2026",
       "status": "completed",
@@ -585,83 +545,6 @@
           "githubUrl": "https://github.com/kubradmrgc/YMH219-KeyEventLogger"
         }
       ]
-    },
-    {
-      "id": "omdb-project",
-      "slug": "omdb-film-ara",
-      "title": {
-        "tr": "OMDB Film Ara",
-        "en": "OMDB Movie Search"
-      },
-      "description": {
-        "tr": "OMDB API ile film arayan, filtreleyen ve detay sayfası sunan responsive tek sayfalık web uygulaması. URL ve localStorage ile arama kalıcılığı.",
-        "en": "Responsive single-page app for searching and filtering movies via the OMDB API, with detail pages and search persistence via URL and localStorage."
-      },
-      "technologies": [
-        "JavaScript",
-        "HTML5",
-        "CSS3",
-        "OMDB API",
-        "GitHub Pages"
-      ],
-      "image": "/projects/covers/omdb.svg",
-      "liveUrl": "https://kubradmrgc.github.io/omdb-project/",
-      "githubUrl": "https://github.com/kubradmrgc/omdb-project",
-      "featured": false,
-      "order": 12,
-      "category": "frontend",
-      "year": "2025",
-      "status": "completed"
-    },
-    {
-      "id": "web-lab-hello",
-      "slug": "web-lab",
-      "title": {
-        "tr": "Web Lab — Responsive Portfolio",
-        "en": "Web Lab — Responsive Portfolio"
-      },
-      "description": {
-        "tr": "React ve TypeScript ile geliştirilen, mobile-first CSS, design token'lar ve fluid typography kullanan portfolyo laboratuvar projesi. Lighthouse erişilebilirlik: 96.",
-        "en": "Portfolio lab project built with React and TypeScript, using mobile-first CSS, design tokens, and fluid typography. Lighthouse accessibility score: 96."
-      },
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Vite",
-        "CSS Grid",
-        "Flexbox"
-      ],
-      "image": "/projects/covers/web-lab.svg",
-      "githubUrl": "https://github.com/kubradmrgc/web-lab-hello",
-      "featured": false,
-      "order": 13,
-      "category": "frontend",
-      "year": "2025",
-      "status": "completed"
-    },
-    {
-      "id": "bilgi-sistemleri-guvenligi",
-      "slug": "bilgi-sistemleri-guvenligi",
-      "title": {
-        "tr": "Bilgi Sistemleri Güvenliği",
-        "en": "Information Systems Security"
-      },
-      "description": {
-        "tr": "Rastgele sayı üreteci (PRNG) üzerine teknik analiz raporu ve bilgi sistemleri güvenliği dersi kapsamında akademik çalışma.",
-        "en": "Technical analysis report on pseudorandom number generators (PRNG) as part of an information systems security course."
-      },
-      "technologies": [
-        "Security",
-        "Cryptography",
-        "Technical Writing"
-      ],
-      "image": "/projects/covers/security.svg",
-      "githubUrl": "https://github.com/kubradmrgc/bilgiSistemleriG-venli-i",
-      "featured": false,
-      "order": 14,
-      "category": "security",
-      "year": "2025",
-      "status": "completed"
     }
   ]
 }

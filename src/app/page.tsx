@@ -16,7 +16,7 @@ export default function RootPage() {
       <script dangerouslySetInnerHTML={{ __html: redirectScript }} />
       <p className="container-page py-20 text-center text-ink-soft">
         <a href={defaultHref} className="font-semibold text-accent underline">
-          kubradmrgc.github.io/portfolio
+          Kübra Demirgüç — Portfolio
         </a>
       </p>
     </>

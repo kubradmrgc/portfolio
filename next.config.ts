@@ -5,8 +5,8 @@ import { fileURLToPath } from "url";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
-// GitHub Pages: https://kubradmrgc.github.io/portfolio/
-const basePath = "/portfolio";
+// GitHub Pages iş akışı "/portfolio" verir; Vercel ve yerel geliştirmede site kökte çalışır.
+const basePath = process.env.PAGES_BASE_PATH ?? "";
 
 const nextConfig: NextConfig = {
   output: "export",

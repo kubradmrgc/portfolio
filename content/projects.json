@@ -59,6 +59,67 @@
       }
     },
     {
+      "id": "firat-mevzuat-assistant",
+      "slug": "firat-mevzuat-asistani",
+      "title": {
+        "tr": "Fırat Üniversitesi Mevzuat Asistanı",
+        "en": "Fırat University Regulation Assistant"
+      },
+      "description": {
+        "tr": "Üniversitenin yürürlükteki yönetmelik ve yönergelerine dayanarak soruları yanıtlayan, her yanıtta madde ve PDF sayfasını gösteren RAG asistanı. Dayanağı olmayan sorularda tahmin yürütmez.",
+        "en": "RAG assistant that answers questions from the university's regulations in force, citing the article and PDF page for every answer. It refuses instead of guessing when there's no legal basis."
+      },
+      "longDescription": {
+        "tr": "149 belge siteden toplanıp Türkçe OCR ile okunuyor, madde-fıkra-bent sınırlarından bölünüyor ve BGE-M3 + BM25 hibrit aramayla indeksleniyor. Model önce soruyu yanıtlayan hükümleri seçiyor, sonra yalnızca onları görerek yanıt yazıyor; kod da yanıttaki her sayının kaynakta geçtiğini denetliyor. Yerel Ollama modeliyle çalışıyor, tam sayfa arayüzün yanında siteye tek satırla eklenen bir pencere (widget) de var.",
+        "en": "149 documents are collected from the site, read with Turkish OCR, split along article/paragraph/clause boundaries, and indexed with BGE-M3 + BM25 hybrid search. The model first selects the provisions that answer the question, then writes the answer seeing only those, and code checks that every number in the answer appears in the source. It runs on a local Ollama model and ships both a full-page UI and a one-line embeddable widget."
+      },
+      "highlights": {
+        "tr": [
+          "Test sorularının %96'sında doğru madde ilk 8 sonuçta",
+          "Kapsam dışı 35 sorunun 33'ünde doğru ret",
+          "Çelişen yönetmelik ve yönerge hükümlerini ikisini birden kaynağıyla gösterme",
+          "Sitedeki API sayfalama hatası yüzünden kaybolan 8 belgenin tespiti ve kurtarılması",
+          "Soru metni günlüğe yazılmaz; kimlik no, telefon ve e-posta modele gitmeden maskelenir"
+        ],
+        "en": [
+          "Correct article in the top 8 results for 96% of test questions",
+          "Correct refusal on 33 of 35 out-of-scope questions",
+          "Shows both conflicting provisions with their sources instead of picking one",
+          "Found and recovered 8 documents lost to a pagination bug in the site's API",
+          "Questions aren't logged; ID numbers, phones, and emails are masked before reaching the model"
+        ]
+      },
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "Qdrant",
+        "BGE-M3",
+        "Ollama",
+        "Tesseract OCR",
+        "React",
+        "TypeScript",
+        "Docker"
+      ],
+      "image": "/projects/firat-mevzuat-asistani/yanit-kaynaklar.jpg",
+      "gallery": [
+        "/projects/firat-mevzuat-asistani/yanit-kaynaklar.jpg",
+        "/projects/firat-mevzuat-asistani/celiski.jpg",
+        "/projects/firat-mevzuat-asistani/kapsam-disi-ret.jpg",
+        "/projects/firat-mevzuat-asistani/widget.jpg",
+        "/projects/firat-mevzuat-asistani/karsilama.jpg"
+      ],
+      "githubUrl": "https://github.com/kubradmrgc/firat-mevzuat-assistant",
+      "featured": true,
+      "order": 2,
+      "category": "ai-data",
+      "year": "2026",
+      "status": "in-progress",
+      "note": {
+        "tr": "Prototip aşamasında; yanıtlar yapay zekâ ile üretilir ve resmî görüş değildir.",
+        "en": "Prototype stage; answers are AI-generated and are not an official opinion."
+      }
+    },
+    {
       "id": "fubiltag",
       "slug": "fubiltag-metastaz-simulasyonu",
       "title": {
@@ -102,7 +163,7 @@
       "image": "/projects/covers/fubiltag.svg",
       "githubUrl": "https://github.com/Weli-byte/FUBiltagteam",
       "featured": true,
-      "order": 2,
+      "order": 3,
       "category": "research",
       "year": "2026",
       "status": "in-progress",
@@ -157,10 +218,50 @@
       "image": "/projects/covers/qubit.svg",
       "githubUrl": "https://github.com/kubradmrgc/QubIT",
       "featured": true,
-      "order": 3,
+      "order": 4,
       "category": "backend",
       "year": "2026",
       "status": "in-progress"
+    },
+    {
+      "id": "akredid",
+      "slug": "akredid",
+      "title": {
+        "tr": "akredid",
+        "en": "akredid"
+      },
+      "description": {
+        "tr": "Diploma ve sertifikaların, transkript ya da kişisel veri paylaşılmadan doğrulanabildiği akademik yeterlilik doğrulama ağı. W3C DID ve Verifiable Credential standartlarına dayanıyor.",
+        "en": "Academic credential verification network where diplomas and certificates can be verified without sharing transcripts or personal data. Built on W3C DID and Verifiable Credential standards."
+      },
+      "longDescription": {
+        "tr": "Mezun, üniversitenin imzaladığı belgeyi cüzdanında taşıyor; işveren belgenin gerçek ve iptal edilmemiş olduğunu imzadan doğruluyor. Zincire kişisel veri yazılmıyor; yalnızca DID kaydı, iptal kök özeti ve verici anahtarı tutuluyor. Proje şu an Scrum süreci, mimari karar kayıtları ve KVKK çerçevesiyle kuruluş aşamasında; ilk teknik dilim issuer, cüzdan ve verifier ekranlarından oluşuyor.",
+        "en": "The graduate carries the university-signed credential in a wallet, and the employer verifies from the signature that it's genuine and not revoked. No personal data goes on-chain; only DID records, the revocation root, and the issuer key are stored. The project is currently being set up with a Scrum process, architecture decision records, and a GDPR/KVKK framework; the first technical slice covers the issuer, wallet, and verifier screens."
+      },
+      "technologies": [
+        "W3C DID",
+        "Verifiable Credentials",
+        "Scrum",
+        "ADR"
+      ],
+      "image": "/projects/covers/akredid.svg",
+      "featured": false,
+      "order": 5,
+      "category": "security",
+      "year": "2026",
+      "status": "in-progress",
+      "role": {
+        "tr": "Issuer ve verifier ekranı",
+        "en": "Issuer and verifier screen"
+      },
+      "team": {
+        "tr": "2 kişilik ekip",
+        "en": "Team of 2"
+      },
+      "note": {
+        "tr": "Depo şimdilik gizli; kod iskeleti ilk sprintle birlikte gelecek.",
+        "en": "The repository is private for now; the code skeleton arrives with the first sprint."
+      }
     },
     {
       "id": "aktar-otomasyonu",
@@ -201,7 +302,7 @@
       "image": "/projects/covers/aktar-otomasyonu.svg",
       "githubUrl": "https://github.com/kubradmrgc/AktarOtomasyonu-DevaSoft",
       "featured": false,
-      "order": 4,
+      "order": 6,
       "category": "desktop",
       "year": "2026",
       "status": "in-progress"
@@ -252,7 +353,7 @@
       ],
       "githubUrl": "https://github.com/kubradmrgc/sigorta-dwh-pipeline",
       "featured": false,
-      "order": 5,
+      "order": 7,
       "category": "ai-data",
       "year": "2026",
       "status": "completed",
@@ -269,27 +370,135 @@
         "en": "TerraVision"
       },
       "description": {
-        "tr": "JWT kimlik doğrulama, ürün/sipariş/sepet yönetimi, randevu ve AR modülleri içeren ASP.NET Core REST API. SignalR ile gerçek zamanlı senkronizasyon; Next.js ve React Native istemcileri.",
-        "en": "ASP.NET Core REST API with JWT auth, product/order/cart management, appointments, and AR modules. Real-time sync via SignalR; Next.js and React Native clients."
+        "tr": "Bitki e-ticareti, AR ile ürün önizleme, bahçe bakım takvimi, peyzaj danışmanlığı ve ürün takasını (TerraTakas) tek platformda birleştiren full-stack uygulama.",
+        "en": "Full-stack platform combining plant e-commerce, AR product previews, a garden care calendar, landscaping consultations, and product swaps (TerraTakas)."
       },
       "longDescription": {
-        "tr": "SQL Server ve Redis önbellekleme, repository pattern ve katmanlı mimari ile geliştirilen full-stack platform projesi.",
-        "en": "Full-stack platform built with SQL Server, Redis caching, repository pattern, and layered architecture."
+        "tr": "ASP.NET Core 9 API'si üzerinde Next.js web ve React Native mobil istemciler çalışıyor; ortak sözleşme katmanı iki istemcide de paylaşılıyor. Sepet, sipariş, stok, bildirim ve sohbet güncellemeleri SignalR ile canlı akıyor. Backend, web ve mobil için ayrı CI işleri var.",
+        "en": "Next.js web and React Native mobile clients run on an ASP.NET Core 9 API, sharing a common contracts package. Cart, order, stock, notification, and chat updates stream live over SignalR. Backend, web, and mobile each have their own CI jobs."
       },
       "technologies": [
         "C#",
         "ASP.NET Core",
+        "EF Core",
         "SQL Server",
-        "Redis",
         "SignalR",
         "Next.js",
         "React Native"
       ],
-      "image": "/projects/covers/terravision.svg",
+      "image": "/projects/terravision/hero.jpg",
       "githubUrl": "https://github.com/kubradmrgc/TerraVision",
       "featured": false,
-      "order": 6,
+      "order": 8,
       "category": "full-stack",
+      "year": "2026",
+      "status": "completed",
+      "gallery": [
+        "/projects/terravision/hero.jpg",
+        "/projects/terravision/web-marketplace.jpg",
+        "/projects/terravision/mobile-store.jpg",
+        "/projects/terravision/mobile-ar.jpg",
+        "/projects/terravision/architecture.jpg"
+      ],
+      "highlights": {
+        "tr": [
+          "Mobilde 3D model ile AR ürün önizleme",
+          "SignalR ile canlı sepet, sipariş ve sohbet",
+          "Müşteri, danışman ve admin rolleri; JWT kimlik doğrulama",
+          "Web ve mobilde paylaşılan @terravision/shared paketi"
+        ],
+        "en": [
+          "AR product preview with 3D models on mobile",
+          "Live cart, orders, and chat via SignalR",
+          "Customer, consultant, and admin roles with JWT auth",
+          "@terravision/shared package used by both web and mobile"
+        ]
+      },
+      "note": {
+        "tr": "Görseller ürün deneyimini temsil eden arayüz mockup'larıdır.",
+        "en": "Images are interface mockups representing the product experience."
+      }
+    },
+    {
+      "id": "taksimetre",
+      "slug": "taksimetre",
+      "title": {
+        "tr": "Taksimetre",
+        "en": "Taksimetre"
+      },
+      "description": {
+        "tr": "Türkiye'nin 81 ilinin taksi tarifesiyle mesafe, bekleme ve köprü-tünel geçişlerine göre ücret hesaplayan web uygulaması. GPS ile canlı yolculuk, harita rotası, durak rehberi ve şikayet hatları içerir.",
+        "en": "Web app that estimates taxi fares with tariffs for all 81 Turkish provinces, based on distance, waiting time, and bridge/tunnel tolls. Includes live GPS trips, map routing, a taxi stand guide, and complaint lines."
+      },
+      "longDescription": {
+        "tr": "Tarifeler birden çok kaynaktan Node betikleriyle senkronize ediliyor; İstanbul'un sarı, turkuaz, 8+1 ve siyah taksi segmentleri ayrı hesaplanıyor. Canlı yolculukta mesafe Haversine ile birikiyor, hız 10 km/s'nin altına düşünce süre beklemeye ekleniyor. PWA olarak kurulabiliyor ve her il için ayrı SEO sayfası üretiliyor.",
+        "en": "Tariffs are synced from multiple sources with Node scripts, and Istanbul's yellow, turquoise, 8+1, and black taxi segments are priced separately. During live trips, distance accumulates via Haversine and time below 10 km/h counts as waiting. It's installable as a PWA and generates an SEO page for every province."
+      },
+      "highlights": {
+        "tr": [
+          "81 il tarifesi ve İstanbul taksi segmentleri",
+          "OSRM ile rota ve ücret aralığı",
+          "GPS ile canlı yolculuk ve sapma uyarıları",
+          "Açık/koyu tema, PWA ve sonuç paylaşımı"
+        ],
+        "en": [
+          "Tariffs for 81 provinces and Istanbul taxi segments",
+          "Routing and fare ranges with OSRM",
+          "Live GPS trips with route deviation alerts",
+          "Light/dark theme, PWA, and shareable results"
+        ]
+      },
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS",
+        "Leaflet",
+        "OSRM",
+        "PWA"
+      ],
+      "image": "/projects/taksimetre/hesapla-light.jpg",
+      "gallery": [
+        "/projects/taksimetre/hesapla-light.jpg",
+        "/projects/taksimetre/hesapla-dark.jpg",
+        "/projects/taksimetre/sehirler.jpg",
+        "/projects/taksimetre/istanbul.jpg"
+      ],
+      "liveUrl": "https://kubradmrgc.github.io/taksimetre/",
+      "githubUrl": "https://github.com/kubradmrgc/taksimetre",
+      "featured": false,
+      "order": 9,
+      "category": "frontend",
+      "year": "2026",
+      "status": "completed"
+    },
+    {
+      "id": "bytehane",
+      "slug": "bytehane",
+      "title": {
+        "tr": "ByteHane İçerik Otomasyonu",
+        "en": "ByteHane Content Automation"
+      },
+      "description": {
+        "tr": "ByteHane WhatsApp kanalı için her gün 3 teknoloji haberi ve 4 quiz üreten bulut tabanlı otomasyon. RSS kaynaklarını tarar, Gemini ile Türkçe özetler ve paylaşıma hazır mesajları Telegram'a gönderir.",
+        "en": "Cloud-based automation that produces 3 tech news items and 4 quizzes every day for the ByteHane WhatsApp channel. It scans RSS feeds, summarizes them in Turkish with Gemini, and sends ready-to-post messages to Telegram."
+      },
+      "longDescription": {
+        "tr": "GitHub Actions her sabah 09:00'da çalışıyor; bilgisayarın açık olmasına gerek yok. Daha önce gönderilen haberler geçmiş dosyasıyla eleniyor, kaynaklar ayar dosyasından tek satırla açılıp kapatılabiliyor. WhatsApp'a doğrudan bot bağlanmadığı için ban riski yok.",
+        "en": "GitHub Actions runs it every morning at 09:00, so no computer needs to stay on. Previously sent stories are filtered via a history file, and sources can be toggled with one line in the settings file. No bot connects to WhatsApp directly, so there's no ban risk."
+      },
+      "technologies": [
+        "Python",
+        "Gemini API",
+        "GitHub Actions",
+        "RSS",
+        "Telegram Bot API",
+        "pytest"
+      ],
+      "image": "/projects/covers/bytehane.svg",
+      "featured": false,
+      "order": 10,
+      "category": "ai-data",
       "year": "2026",
       "status": "completed"
     },
@@ -321,6 +530,8 @@
       "gallery": [
         "/projects/ymh219/chat-sunucu.png",
         "/projects/ymh219/chat-istemci.png",
+        "/projects/ymh219/face-coklu.jpg",
+        "/projects/ymh219/face-kamera.jpg",
         "/projects/ymh219/speech-tanima.png",
         "/projects/ymh219/speech-seslendirme.png",
         "/projects/ymh219/flappy-oyun.png",
@@ -328,7 +539,7 @@
       ],
       "githubUrl": "https://github.com/kubradmrgc?tab=repositories&q=YMH219",
       "featured": false,
-      "order": 7,
+      "order": 11,
       "category": "desktop",
       "year": "2026",
       "status": "completed",
@@ -397,7 +608,7 @@
       "liveUrl": "https://kubradmrgc.github.io/omdb-project/",
       "githubUrl": "https://github.com/kubradmrgc/omdb-project",
       "featured": false,
-      "order": 8,
+      "order": 12,
       "category": "frontend",
       "year": "2025",
       "status": "completed"
@@ -423,7 +634,7 @@
       "image": "/projects/covers/web-lab.svg",
       "githubUrl": "https://github.com/kubradmrgc/web-lab-hello",
       "featured": false,
-      "order": 9,
+      "order": 13,
       "category": "frontend",
       "year": "2025",
       "status": "completed"
@@ -447,7 +658,7 @@
       "image": "/projects/covers/security.svg",
       "githubUrl": "https://github.com/kubradmrgc/bilgiSistemleriG-venli-i",
       "featured": false,
-      "order": 10,
+      "order": 14,
       "category": "security",
       "year": "2025",
       "status": "completed"

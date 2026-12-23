@@ -1,6 +1,6 @@
 # Kübra Demirgüç — Portfolio
 
-Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl ile geliştirildi. Statik olarak dışa aktarılıp GitHub Pages'te yayınlanır: [kubradmrgc.github.io/portfolio](https://kubradmrgc.github.io/portfolio/)
+Kişisel portfolyo sitesi. Next.js 16, TypeScript, Tailwind CSS 4 ve next-intl ile geliştirildi. Statik olarak dışa aktarılır; aynı kod hem GitHub Pages'te ([kubradmrgc.github.io/portfolio](https://kubradmrgc.github.io/portfolio/)) hem Vercel'de çalışır.
 
 ## Özellikler
 
@@ -18,7 +18,7 @@ npm install
 npm run dev
 ```
 
-Tarayıcı: [http://localhost:3000/portfolio](http://localhost:3000/portfolio) (site `basePath: "/portfolio"` ile çalışır)
+Tarayıcı: [http://localhost:3000](http://localhost:3000)
 
 ## İçeriği güncelleme
 
@@ -47,14 +47,20 @@ Tarayıcı: [http://localhost:3000/portfolio](http://localhost:3000/portfolio) (
 - UI bileşenleri: `src/components/ui/` (`Button`, `Card`, `Badge`, `PageHeader`, `BlobDecor`, `BrushUnderline`, `Reveal`)
 - Sayfa bileşenleri: `src/components/shells/`
 
-## Deploy (GitHub Pages)
+## Deploy
 
-`next.config.ts` içinde `output: "export"` açık; `npm run build` siteyi `out/` klasörüne statik olarak üretir. `main` dalına her push'ta `.github/workflows/deploy-pages.yml` siteyi derleyip GitHub Pages'e yükler.
+`next.config.ts` içinde `output: "export"` açık; `npm run build` siteyi `out/` klasörüne statik olarak üretir. Statik yayında sunucu olmadığı için `proxy.ts` kullanılmaz; kök adres tarayıcı diline göre `/tr/` veya `/en/` sayfasına yönlendirir.
+
+### GitHub Pages
+
+`main` dalına her push'ta `.github/workflows/deploy-pages.yml` siteyi derleyip yayınlar. İş akışı `PAGES_BASE_PATH=/portfolio` verdiği için site `/portfolio` alt yolunda üretilir.
 
 - Repo ayarlarında **Settings → Pages → Source** değeri **GitHub Actions** olmalı.
-- Statik yayında sunucu olmadığı için `proxy.ts` kullanılmaz; kök adres (`/portfolio/`) tarayıcı diline göre `/tr/` veya `/en/` sayfasına yönlendirir.
-- `next/image` ve düz `<a>` linkleri `basePath`'i kendiliğinden eklemez; `public/` altındaki dosyalara giden yollarda `withBasePath()` (`src/lib/utils.ts`) kullanın.
-- Kendi alan adınıza geçerseniz `next.config.ts` içindeki `basePath` değerini ve `NEXT_PUBLIC_SITE_URL` değişkenini güncelleyin.
+- `next/image` ve düz `<a>` linkleri alt yolu kendiliğinden eklemez; `public/` altındaki dosyalara giden yollarda `withBasePath()` (`src/lib/utils.ts`) kullanın.
+
+### Vercel
+
+[vercel.com/new](https://vercel.com/new) üzerinden repoyu içe aktarın; ek ayar gerekmez. Site kökte çalışır ve adres `VERCEL_PROJECT_PRODUCTION_URL` üzerinden otomatik bulunur. Kendi alan adınızı bağlarsanız `NEXT_PUBLIC_SITE_URL` değişkenini o adresle tanımlayın.
 
 ## Proje yapısı
 

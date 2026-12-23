@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="825" viewBox="0 0 800 550" role="img" aria-label="ByteHane">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf0c9"/>
+      <stop offset="1" stop-color="#fbe3cf"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#3d2f4a" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="550" fill="url(#bg)"/>
+  <rect width="800" height="550" fill="url(#dots)"/>
+  <path d="M-40 430 C120 370 220 490 380 450 C520 415 560 510 840 470 V590 H-40 Z" fill="#ffffff" opacity="0.45"/>
+  <path d="M620 -30 C720 10 760 90 840 80 V-30 Z" fill="#ffffff" opacity="0.4"/>
+  <circle cx="170" cy="150" r="60" fill="#f2c46d" opacity="0.25"/>
+  <path d="M450 110 H690 A22 22 0 0 1 712 132 V262 A22 22 0 0 1 690 284 H540 L496 322 V284 H450 A22 22 0 0 1 428 262 V132 A22 22 0 0 1 450 110 Z" fill="#ffffff" opacity="0.92"/>
+  <rect x="456" y="140" width="80" height="58" rx="10" fill="#f2c46d"/>
+  <rect x="552" y="144" width="130" height="12" rx="6" fill="#3d2f4a" opacity="0.2"/>
+  <rect x="552" y="168" width="100" height="10" rx="5" fill="#3d2f4a" opacity="0.12"/>
+  <rect x="552" y="188" width="116" height="10" rx="5" fill="#3d2f4a" opacity="0.12"/>
+  <circle cx="470" cy="236" r="10" fill="#f0b48f"/>
+  <rect x="490" y="230" width="110" height="12" rx="6" fill="#3d2f4a" opacity="0.15"/>
+  <circle cx="640" cy="236" r="10" fill="#8fc7a8"/>
+  <path d="M634 236 L639 241 L647 231" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="110" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#3d2f4a">ByteHane</text>
+  <text x="112" y="436" font-family="'Courier New', monospace" font-size="17" fill="#3d2f4a" opacity="0.65">daily tech news · quiz bot</text>
+</svg>

@@ -8,6 +8,7 @@ export interface SocialLinks {
 
 export interface CommunityChannels {
   name: string;
+  projectSlug?: string;
   telegram?: string;
   whatsapp?: string;
 }

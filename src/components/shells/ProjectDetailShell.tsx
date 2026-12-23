@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Code2, Eye, Info } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { getAdjacentProjects, localize } from "@/lib/content";
+import { getAdjacentProjects, getSiteConfig, localize } from "@/lib/content";
 import { categoryMessageKey, statusMessageKey } from "@/lib/project-card";
 import { categoryTone, toneStyles } from "@/lib/tones";
 import { cn, withBasePath } from "@/lib/utils";
@@ -14,6 +14,7 @@ import { Card } from "@/components/ui/Card";
 import { Reveal } from "@/components/ui/Reveal";
 import { BlobDecor, Sparkle } from "@/components/ui/BlobDecor";
 import { BrushUnderline } from "@/components/ui/BrushUnderline";
+import { CommunityCard } from "@/components/ui/CommunityCard";
 
 interface ProjectDetailShellProps {
   project: Project;
@@ -31,6 +32,8 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
   const gallery = project.gallery?.length ? project.gallery : [project.image];
   const highlights = project.highlights?.[locale] ?? [];
   const inProgress = project.status === "in-progress";
+  const community = getSiteConfig().community;
+  const showCommunity = community?.projectSlug === project.slug;
 
   const facts = [
     { label: t("year"), value: project.year },
@@ -224,6 +227,12 @@ export async function ProjectDetailShell({ project, locale }: ProjectDetailShell
           </div>
         </aside>
       </div>
+
+      {community && showCommunity && (
+        <Reveal className="mt-20">
+          <CommunityCard community={community} />
+        </Reveal>
+      )}
 
       {/* Prev / next */}
       <nav className="mt-20 grid grid-cols-1 gap-4 border-t border-line pt-10 sm:grid-cols-2" aria-label="Projects">

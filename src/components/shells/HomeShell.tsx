@@ -19,6 +19,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { BlobDecor, Sparkle, Squiggle } from "@/components/ui/BlobDecor";
 import { BrushUnderline } from "@/components/ui/BrushUnderline";
 import { TechMarquee } from "@/components/ui/TechMarquee";
+import { CommunityCard } from "@/components/ui/CommunityCard";
 import { ProjectCard } from "@/components/projects/ProjectCard";
 
 interface HomeShellProps {
@@ -248,6 +249,14 @@ export async function HomeShell({ locale }: HomeShellProps) {
           ))}
         </div>
       </section>
+
+      {siteConfig.community && (
+        <section className="container-page pt-24 md:pt-32">
+          <Reveal>
+            <CommunityCard community={siteConfig.community} />
+          </Reveal>
+        </section>
+      )}
 
       {/* CTA */}
       <section className="container-page pt-24 md:pt-32">

@@ -139,7 +139,21 @@
   "footer": {
     "rights": "Tüm hakları saklıdır.",
     "madeWith": "Next.js ve biraz pastel boya ile yapıldı.",
-    "community": "{name} kanalları"
+    "community": "{name} kanalları",
+    "join": "{name}'ye katıl"
+  },
+  "community": {
+    "eyebrow": "{name} · her sabah 09:00",
+    "title": "Güne bir kahve, üç haber ve dört quizle başla",
+    "subtitle": "{name}, kendi yazdığım otomasyonla her sabah teknoloji gündemini Türkçe özetleyip quizlerle kanala bırakıyor. Kanala katıl, gündemi kaçırma; quizlerde kendini de dene.",
+    "perks": ["3 seçilmiş teknoloji haberi", "4 quiz", "Türkçe özet", "Ücretsiz"],
+    "whatsapp": "WhatsApp kanalına katıl",
+    "telegram": "Telegram'da takip et",
+    "schedule": "kanal · her sabah 09:00",
+    "previewNewsLabel": "Günün haberi",
+    "previewNews": "Yeni açık kaynak model yayında: ne değişti, kimin işine yarar? 2 dakikada özet.",
+    "previewQuizLabel": "Quiz",
+    "previewQuiz": "HTTP 418 durum kodu neyi ifade eder? A) Zaman aşımı  B) I'm a teapot  C) Yetkisiz"
   },
   "theme": {
     "light": "Açık tema",

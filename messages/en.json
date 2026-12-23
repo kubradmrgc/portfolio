@@ -139,7 +139,21 @@
   "footer": {
     "rights": "All rights reserved.",
     "madeWith": "Made with Next.js and a little pastel paint.",
-    "community": "{name} channels"
+    "community": "{name} channels",
+    "join": "Join {name}"
+  },
+  "community": {
+    "eyebrow": "{name} · every morning at 09:00",
+    "title": "Start your day with a coffee, three stories and four quizzes",
+    "subtitle": "Every morning, {name} uses an automation I built to summarize the tech news in Turkish and post it to the channel with quizzes. Join to stay on top of the news and test yourself along the way.",
+    "perks": ["3 hand-picked tech stories", "4 quizzes", "Turkish summaries", "Free"],
+    "whatsapp": "Join the WhatsApp channel",
+    "telegram": "Follow on Telegram",
+    "schedule": "channel · every morning at 09:00",
+    "previewNewsLabel": "Story of the day",
+    "previewNews": "A new open-source model just dropped: what changed and who is it for? Summed up in 2 minutes.",
+    "previewQuizLabel": "Quiz",
+    "previewQuiz": "What does HTTP status 418 mean? A) Timeout  B) I'm a teapot  C) Unauthorized"
   },
   "theme": {
     "light": "Light theme",

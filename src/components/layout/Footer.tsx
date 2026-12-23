@@ -46,7 +46,7 @@ export async function Footer({ name }: FooterProps) {
               className="flex items-center gap-1 rounded-full border border-line bg-surface/60 py-1 pl-4 pr-1"
             >
               <span className="mr-1 font-mono text-[11px] uppercase tracking-[0.15em] text-ink-soft">
-                {community.name}
+                {t("join", { name: community.name })}
               </span>
               {channels.map((channel) => (
                 <a
